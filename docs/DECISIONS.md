@@ -16,3 +16,7 @@
 추가 키로 관리한다. [실제 Qt 구현 갤러리](https://github.com/rodetoast/toasty/blob/418c9334d10b313a062cd1ac9dfee0fbc1f1fdfb/docs/ui-reviews/southpaw-refresh/README.md).
 프레임 막대를 용량 예측으로 표시하지 않고, 경로 존재와 호스트 실행 확인을 구분한다.
 Qt offscreen 자료는 물리 Windows·배포 EXE 검증을 대신하지 않는다.
+
+같은 날 2차 적용: Pretendard/OFL을 내장하고 UI 선형 아이콘/라이선스와 체크·부분 선택·비활성
+모양을 함께 관리한다. 실행 확인은 세션·경로·요청 세대에 묶어 늦은 결과를 버리며 저장 검증과
+혼동하지 않는다. [2차 Qt 구현 근거](https://github.com/rodetoast/toasty/blob/6de7264dd9505be34442c1369cd7f6496811c09d/docs/ui-reviews/southpaw-polish/README.md).
