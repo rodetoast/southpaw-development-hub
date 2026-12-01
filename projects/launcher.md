@@ -9,7 +9,8 @@
 - **시각 검토 자료** 공식 회사 심볼은 헤더에 적용하고 기존 제품 아이콘은 제목 표시줄에 유지했습니다. [0.2.2 헤더 변경 전후 갤러리](https://github.com/rodetoast/creative-group-launcher/blob/8bb91efeeb0b67f948309eeb379cc7c37f245321/docs/ui-reviews/header-branding/README.md) · [변경 후 다크 100% 대표 PNG](https://raw.githubusercontent.com/rodetoast/creative-group-launcher/8bb91efeeb0b67f948309eeb379cc7c37f245321/docs/ui-reviews/header-branding/after-dark-100.png)
 - **작업 공간 검토** [Windows 갤러리](https://github.com/rodetoast/creative-group-launcher/blob/89b3b28f5c20f0834a97aa2781156da310bb8c91/docs/ui-reviews/workspace-refinement-20261125/README.md) · [실행 중 도구 상세 PNG](https://raw.githubusercontent.com/rodetoast/creative-group-launcher/89b3b28f5c20f0834a97aa2781156da310bb8c91/docs/ui-reviews/workspace-refinement-20261125/running-detail.png). 도구 상태는 합성 자료입니다.
 - **작업 공간 후속 검토** [Windows 갤러리](https://github.com/rodetoast/creative-group-launcher/blob/72d7926325b82cd82612e29714371a4b2514e38b/docs/ui-reviews/workspace-followup-20261125/README.md) · [바로가기 패널 대표 PNG](https://raw.githubusercontent.com/rodetoast/creative-group-launcher/72d7926325b82cd82612e29714371a4b2514e38b/docs/ui-reviews/workspace-followup-20261125/shortcut-actions.png). 실제 Qt 화면에서 합성 도구 상태를 사용했습니다.
-- **확인일** 2026-11-26
+- **PS2ASE 운영 전 검증** [RC3 런처 검증](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md). Rod16과 Toast9를 유지한 시험에서 업데이트 및 복구를 확인했습니다.
+- **확인일** 2026-12-01
 
 ### PS2ASE 0.3.7 후보 인계 (2026-12-01)
 
