@@ -2,6 +2,7 @@
 
 아티스트가 Photoshop과 Aseprite 사이에서 레이어와 프레임을 주고받습니다.
 
+- **공통 UI/UX 참고 (2026-12-01)** 런처에서 이어진 PS2ASE의 0.3.7 디자인과 사용성 개선을 [공통 가이드](../docs/TOOL_UI_DESIGN_GUIDE.md)로 정리했습니다. 첫 적용 대상은 (3) Aseprite TagMaster이며 제품별 설계와 구현은 별도 진행합니다.
 - **구현 범위** 로컬 파일을 통한 레이어 전송과 프레임·정렬 지원
 - **운영 버전** [0.3.7 / Rod Latest17](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017) · `ps2ase` · 원본 `0.3.7-rc3-ac0d5d9`. Toast9 내 기존 버전은 0.3.6이며 Bridge는 Rod17을 조회합니다.
 - **RC3 런처 검증 (2026-12-01)** [운영 공개 검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md#rod17-운영-배포-2026-12-01) · [격리 Windows 설치·갱신·복구](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md). 기존 링크 보존 및 명시적 재생성 시 추가 링크 제약을 확인했습니다. 직원 PC 적용과 게시 후 호스트 실동작은 미검증입니다.
