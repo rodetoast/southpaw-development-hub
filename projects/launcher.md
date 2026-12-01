@@ -11,4 +11,8 @@
 - **작업 공간 후속 검토** [Windows 갤러리](https://github.com/rodetoast/creative-group-launcher/blob/72d7926325b82cd82612e29714371a4b2514e38b/docs/ui-reviews/workspace-followup-20261125/README.md) · [바로가기 패널 대표 PNG](https://raw.githubusercontent.com/rodetoast/creative-group-launcher/72d7926325b82cd82612e29714371a4b2514e38b/docs/ui-reviews/workspace-followup-20261125/shortcut-actions.png). 실제 Qt 화면에서 합성 도구 상태를 사용했습니다.
 - **확인일** 2026-11-26
 
+### PS2ASE 0.3.7 후보 인계 (2026-12-01)
+
+제품 독립 검증이 끝난 `ps2ase` RC3를 [격리 설치·전환·실패 복구 시험](https://github.com/rodetoast/PS2ASE/blob/60a57b52d99299f3d4a2da2039a3941e125acbd5/docs/RELEASE_0.3.7_HANDOFF.md#launcher-acceptance-036-to-037) 대상으로 인계했습니다. 기존 0.3.6 업그레이드와 신규 설치를 확인하고, 동일 앱 항목의 새 표시명은 Photoshop ↔ Aseprite로 시험합니다. Rod16·Toast9, 다른 도구와 직원 배포는 유지합니다. 런처 시험은 미실행이며 운영 승인에 해당하지 않습니다.
+
 [상세 개발 현황](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/creative-group-launcher) · [프로젝트 목록](../docs/PROJECTS.md)
