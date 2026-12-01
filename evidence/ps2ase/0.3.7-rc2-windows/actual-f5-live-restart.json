@@ -1,0 +1,10 @@
+{
+  "JobId": "bridge_job_20261201_130905_4645562",
+  "Source": "aseprite",
+  "Layers": 1,
+  "NativeClipboardUtf16Sha256": "b997d12de8704b73c297090fbbc9be3fefe32cf186823ba9e9c9872b3d7c0728",
+  "OnPublicationSeq": 50,
+  "AfterExitSeq": 52,
+  "AfterRestartSeq": 52,
+  "OriginalClipboardRestored": true
+}

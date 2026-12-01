@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2026-12-01T13:08:27.789+09:00",
+    "phase": "ACCEPT_BEGIN"
+  },
+  {
+    "timestamp": "2026-12-01T13:08:27.792+09:00",
+    "phase": "HIDDEN"
+  },
+  {
+    "timestamp": "2026-12-01T13:08:27.794+09:00",
+    "phase": "FINISHED"
+  },
+  {
+    "timestamp": "2026-12-01T13:08:27.795+09:00",
+    "phase": "ACCEPT_END"
+  }
+]
