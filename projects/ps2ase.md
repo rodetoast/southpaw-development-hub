@@ -1,11 +1,11 @@
-# Ase-PS Bridge Pro
+# Photoshop ↔ Aseprite
 
 아티스트가 Photoshop과 Aseprite 사이에서 레이어와 프레임을 주고받습니다.
 
 - **구현 범위** 로컬 파일을 통한 레이어 전송과 프레임·정렬 지원
-- **운영 버전** 0.3.6
-- **RC3 런처 검증 (2026-12-01)** [결과](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md) · [카드와 상세 화면](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/ui-reviews/ps2ase-037-rc3-launcher/README.md). Rod와 격리 Toast Bridge에서 기존 0.3.6 업데이트·별도 신규 설치·실행·중단 복구·동일 RC3 재시도 확인. 갱신은 기존 링크를 보존합니다. 새 표시명으로 링크를 명시적으로 다시 만들면 두 번째 링크가 생깁니다. 운영 0.3.6 유지, Rod17 서명·Draft·공개는 미승인입니다.
-- **0.3.7 RC3 정식 배포 후보 인계 (2026-12-01)** `0.3.7-rc3-ac0d5d9`: [테스트 전용 Pre-release](https://github.com/rodetoast/PS2ASE/releases/tag/v0.3.7-rc3-ac0d5d9) · [최종 독립 Windows 통과](https://github.com/rodetoast/southpaw-development-hub/issues/3#issuecomment-7300983306) · [런처 시험 계획](https://github.com/rodetoast/PS2ASE/blob/60a57b52d99299f3d4a2da2039a3941e125acbd5/docs/RELEASE_0.3.7_HANDOFF.md#launcher-acceptance-036-to-037). 이슈 #1~#3 모두 종료. 동일 ZIP의 런처 설치·업데이트 검증 결과는 아래 절을 참조합니다. Rod16과 Toast9 및 운영 0.3.6 유지. 서명·게시·직원 배포는 별도 승인 필요.
+- **운영 버전** [0.3.7 / Rod Latest17](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017) · `ps2ase` · 원본 `0.3.7-rc3-ac0d5d9`. Toast9 내 기존 버전은 0.3.6이며 Bridge는 Rod17을 조회합니다.
+- **RC3 런처 검증 (2026-12-01)** [운영 공개 검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md#rod17-운영-배포-2026-12-01) · [격리 Windows 설치·갱신·복구](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md). 기존 링크 보존 및 명시적 재생성 시 추가 링크 제약을 확인했습니다. 직원 PC 적용과 게시 후 호스트 실동작은 미검증입니다.
+- **0.3.7 RC3 배포 전 검증 (2026-12-01)** [독립 Windows 통과](https://github.com/rodetoast/southpaw-development-hub/issues/3#issuecomment-7300983306). 검증한 RC3 ZIP을 Rod17에 그대로 게시했습니다.
 - **0.3.7 RC2 독립 Windows 시험 (2026-12-01)** [RC2 테스트 전용 Pre-release](https://github.com/rodetoast/PS2ASE/releases/tag/v0.3.7-rc2-eadff73). [이슈 #3](https://github.com/rodetoast/southpaw-development-hub/issues/3#issuecomment-7300482217)의 실제 패키지 설치·갱신·Trust/자동 F5·클립보드 검증을 재사용했습니다. 남은 안내 문구 문제는 RC3에 반영했습니다.
 - **가이드 종료·유니코드 실습 경로 (2026-11-27)** 실제 Windows 삭제 잠금에서 가이드 종료, 정리 보류, F5 보호 및 취소가 통과했습니다. `eadff73`에서 F4 종료 표식의 유니코드 조회를 수정했습니다. [이슈 #2 최종 독립 검증](https://github.com/rodetoast/southpaw-development-hub/issues/2#issuecomment-7216568479)에서 Windows 자동 F4 입력으로 종료 탭 보호와 활성 탭 붙여넣기를 확인해 이슈를 닫았습니다. 물리 키 시험은 별도 범위입니다.
 - **독립 검증과 재실행 클립보드 보호 (2026-11-27)** `cb53201`: 시작 이전 작업의 자동 게시를 막고, 유효한 현재 클립보드와 작업 파일은 보존합니다. [이슈 #1 최종 독립 검증](https://github.com/rodetoast/southpaw-development-hub/issues/1#issuecomment-7212264991)에서 Windows 클립보드 텍스트/DIB 유지, 신규 F5 수신 및 기존 복사본 복원을 확인해 이슈를 닫았습니다.
@@ -30,7 +30,7 @@
 - **개발 상태** 0.3.7 Windows Onefile 후보 `0.3.7-rc1-74f57bb` 제작 완료. Photoshop 2027 제품명/내부 28.0(실제 JSX 28.0.0)을 구분해 설정 경로를 보완하고 기존 시작·버전 선택·복사·진단·원본 보호 개선을 포함했습니다. 운영은 계속 0.3.6입니다.
 - **검증** 자동 113개 통과(skip 0). 실제 2027/Aseprite 1.3.18.6 합성 문서로 세 Copy Mode x 세 정렬, 프레임/row 순서·빈 cel, 양방향 픽셀/알파/좌표를 확인했습니다. 패키징 EXE의 Normal Copy/Preview와 역방향 Paste, 2026/2027 목록 구분·저장 경로 복원도 확인했습니다. 2026 및 이전 호스트 실기동, 기존 GUI F4/F5/최초 Trust 재시험과 모든 PC/DPI는 미검증입니다.
 - **후보 소스** `74f57bbf9c01443d1eda6267559762a1088a9236`, 개발 브랜치 `codex/photoshop-2027-candidate-20261124`. 제품명/아이콘/`ps2ase`/`bridge_ui.exe`/설정 위치 유지. [런처 인계·ZIP/EXE 해시](https://github.com/rodetoast/PS2ASE/blob/codex/photoshop-2027-candidate-20261124/docs/RELEASE_0.3.7_HANDOFF.md)
-- **다음 단계** 런처 프로젝트에서 후보 ZIP의 설치/업데이트/보존 경로를 검증한 뒤 별도 승인으로 운영 카탈로그 서명·게시합니다. 이번 작업에서 운영 Release/Latest/카탈로그/태그는 바꾸지 않았습니다.
-- **확인일** 2026-11-27
+- **직원 업데이트** 기존 런처에서 업데이트 확인 후 Photoshop ↔ Aseprite 0.3.7을 적용합니다. 직원별 적용 완료는 미확인입니다.
+- **확인일** 2026-12-01
 
 [상세 개발 현황](https://github.com/rodetoast/PS2ASE/blob/codex/photoshop-2027-candidate-20261124/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/PS2ASE) · [프로젝트 목록](../docs/PROJECTS.md)

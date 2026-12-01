@@ -1,6 +1,6 @@
 # 프로젝트 목록
 
-확인일 2026-11-26. 운영 버전은 공개 [Rod 카탈로그16](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000016)의 서명을 검증해 기록했습니다. 기존 설치는 [Toast 호환 카탈로그9](https://github.com/toast-source/creative-group-releases/releases/tag/production-catalog-000009)를 사용합니다.
+확인일 2026-12-01. 운영 버전은 공개 [Rod 카탈로그17](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017)의 서명을 검증해 기록했습니다. 기존 Toast 설치는 [호환 카탈로그9](https://github.com/toast-source/creative-group-releases/releases/tag/production-catalog-000009)의 Bridge를 거쳐 Rod로 전환할 수 있습니다.
 
 ## 개발 관리 번호
 
@@ -24,11 +24,11 @@
 
 | 프로그램 | 런처 app_id | 운영 버전 | 개발 상태 | 상세 |
 | --- | --- | --- | --- | --- |
-| [Southpaw 도구 런처](../projects/launcher.md) | `creative-group-launcher` | 0.2.3 | GUI 0.2.3 / Bootstrap v4가 Rod Latest16에 공개됐습니다. 공개 8자산과 Rod15·Toast9의 업데이트 조회 호환성을 확인했습니다. 회사 도구 5개의 운영 자산과 카탈로그 항목은 유지했습니다. | [상세](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PROJECT_STATUS.md) |
+| [Southpaw 도구 런처](../projects/launcher.md) | `creative-group-launcher` | 0.2.3 | Bootstrap v4 및 GUI 유지. Rod Latest17의 공개 8자산과 Rod16·Toast9 Bridge 조회 호환성 검증. | [상세](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PROJECT_STATUS.md) |
 | [TileNamer](../projects/tilenamer.md) | `tilenamer` | 0.1.6 RC3 | RC3 운영. 배포 기록에서 실행에 필요한 내장 규칙 데이터를 포함합니다. | [상세](https://github.com/rodetoast/TileNamer/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 | [ase_viewer](../projects/ase-viewer.md) | `ase-viewer` | 0.5.8.4 | 0.5.8.5 개발 소스에 Viewport Quick Inspector를 추가했습니다. 운영은 0.5.8.4입니다. | [상세](https://github.com/rodetoast/toastie/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 | [AsepriteTagMaster](../projects/tag-master.md) | `tag-master` | 0.4.0 | 소스와 운영 버전 모두 0.4.0입니다. 후속 바이너리는 미확인입니다. | [상세](https://github.com/rodetoast/toasty/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
-| [Ase-PS Bridge Pro](../projects/ps2ase.md) | `ps2ase` | 0.3.6 | RC3 독립·런처 검증 완료. 기존 링크 보존, 명시적 재생성 시 추가 링크 제약. 운영 유지. | [RC3 Pre-release](https://github.com/rodetoast/PS2ASE/releases/tag/v0.3.7-rc3-ac0d5d9) · [런처 검증 결과](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md) |
+| [Photoshop ↔ Aseprite](../projects/ps2ase.md) | `ps2ase` | 0.3.7 | 기존 검증 RC3가 Rod17에 정식 공개됐습니다. 기존 바로가기 보존. | [Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017) · [검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md#rod17-운영-배포-2026-12-01) |
 | [Pivot_Fixer](../projects/pivot-fixer.md) | `pivot-fixer` | 0.3.3 | 0.3.3 운영 및 선별 개발 체크포인트를 확인했습니다. 후속 바이너리는 미확인입니다. | [상세](https://github.com/rodetoast/Pivot-Fixer/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 | [Pixel Effect Maker](../projects/pixel-effect-maker.md) | 미확정 | 등록 없음 | 소스 0.0.25 Early Preview입니다. 운영 카탈로그 및 독립 Latest Release는 확인되지 않았습니다. | [상세](https://github.com/rodetoast/Pixel_Effect_Maker/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 
