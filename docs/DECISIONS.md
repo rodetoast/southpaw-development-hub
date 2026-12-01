@@ -10,3 +10,9 @@
 | 도구별 UI 프레임워크를 유지하며 런처 시각 토큰 적용 | [PS2ASE 적용 예](https://github.com/rodetoast/PS2ASE/blob/582f185e79ec2a10dee2253bf2cd380960f3bce9/docs/ui-reviews/launcher-system/README.md): 런처 글꼴과 다크 색상을 공유하되, 작업 도구에는 더 조밀한 간격을 적용하고 기존 Widgets와 입력·전송 계약을 유지합니다. 동작 설명 그림은 시안이 아니라 구현을 기준으로 합니다. [공통 도구 UI/UX 설계 가이드](TOOL_UI_DESIGN_GUIDE.md)와 각 도구별 인계 자료를 활용합니다. |
 
 [런처 현황](../projects/launcher.md)
+
+2026-12-01 적용 기록: [(3) TagMaster](../projects/tag-master.md)에 공통 시각 토큰을 PyQt6로 적용했다.
+설정·사전의 기존 저장 계약과 10MB 분할 엔진을 보존하고 신규 오타 규칙은 기존 설정 파일의
+추가 키로 관리한다. [실제 Qt 구현 갤러리](https://github.com/rodetoast/toasty/blob/418c9334d10b313a062cd1ac9dfee0fbc1f1fdfb/docs/ui-reviews/southpaw-refresh/README.md).
+프레임 막대를 용량 예측으로 표시하지 않고, 경로 존재와 호스트 실행 확인을 구분한다.
+Qt offscreen 자료는 물리 Windows·배포 EXE 검증을 대신하지 않는다.
