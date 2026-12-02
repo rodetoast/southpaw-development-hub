@@ -75,4 +75,13 @@ venv 부재로 배치 환경 생성은 실패했으나 UI_TEST 공유 venv 의�
 업무 원본과 전체 목록을 올리지 않았다. 중첩 분할 추가 수동 검증은 사용자 결정으로 보류;
 분할/Loop/백업·런처 및 버전/배포는 유지.
 
+## 검수 판단 UX와 컴팩트 메인 — 2026-12-02
+
+[개발 소스 4216b4d](https://github.com/rodetoast/toasty/commit/4216b4d86754873c283ad4bacbc85737f8230cc8) ·
+[실제 Qt 화면](https://github.com/rodetoast/toasty/blob/4216b4d86754873c283ad4bacbc85737f8230cc8/docs/ui-reviews/review-decision-ux/README.md).
+행별 이름/스펠링 팝업 및 상단 미확인 안내, 변경/유지/제외·같은 미확인 후보 적용과 재판단.
+미확인과 실제 저장을 분리하고, 선택 뒤 충돌·백업·저장 검증을 유지했다. Windows 소스판 논리
+크기 메인440×760/리포트1200×800 및 새 다크 팝업 확인. 관련57개·200% 신규7개·실제
+합성 복사본 백업/재열기 통과. 후보 생성·사전/분할 엔진 및 버전·런처·운영 배포 변경 없음.
+
 [상세 개발 현황](https://github.com/rodetoast/toasty/blob/codex/tagmaster-ui-refresh-20261201/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
