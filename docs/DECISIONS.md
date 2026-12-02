@@ -20,3 +20,10 @@ Qt offscreen 자료는 물리 Windows·배포 EXE 검증을 대신하지 않는�
 같은 날 2차 적용: Pretendard/OFL을 내장하고 UI 선형 아이콘/라이선스와 체크·부분 선택·비활성
 모양을 함께 관리한다. 실행 확인은 세션·경로·요청 세대에 묶어 늦은 결과를 버리며 저장 검증과
 혼동하지 않는다. [2차 Qt 구현 근거](https://github.com/rodetoast/toasty/blob/6de7264dd9505be34442c1369cd7f6496811c09d/docs/ui-reviews/southpaw-polish/README.md).
+
+2026-12-02 사용자 피드백 승인8b8b808에 따라 (3) TagMaster 개발 소스의 10MB 정책을 폐지했다.
+자동은 동일 요청 개수 N/순서 유지/프레임 근사 분배, 직접은 선택 경계를 유지한다. 태그 부족은
+개수를 임의 조정하지 않고 실패한다. 원본별 매핑·SHA 검증이 있는 고정 백업을 선택할 수 있으며
+실패 시 저장 차단/암묵적 로컬 대체 금지, 실제 백업 하위 트리만 입력 제외한다. 기존 교정 정책과
+app_id/설정·사전/운영 계약은 유지했다. [구현·검증·미검증](https://github.com/rodetoast/toasty/blob/fd2cf886605e26bd50a6c70b9c19be28015416c8/docs/USER_FEEDBACK_IMPLEMENTATION.md).
+위 10MB 보존 문구는 당시 결정 이력이며 현재 개발 소스 정책이 아니다. 운영 EXE는 변경하지 않았다.
