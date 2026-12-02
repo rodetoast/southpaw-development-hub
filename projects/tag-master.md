@@ -44,4 +44,15 @@ venv 부재로 배치 환경 생성은 실패했으나 UI_TEST 공유 venv 의�
 엔진/교정/백업·이미 완료한 설정/저장 확인/직접 분할은 변경하지 않았으며 전체 회귀는 반복하지
 않았다. 버전/제품 빌드/운영 배포 변경 없음.
 
+## Windows 실사용 후속 — 2026-12-02
+
+[개발 소스 8aaaa69](https://github.com/rodetoast/toasty/commit/8aaaa69462b9a8b4de34d1e7d1bd6c0cb591f1e5) ·
+[100/200% 실제 Qt 화면](https://github.com/rodetoast/toasty/blob/8aaaa69462b9a8b4de34d1e7d1bd6c0cb591f1e5/docs/ui-reviews/usability-cleanup-20261202/README.md).
+환경 설정·사전, 이번 작업의 백업 선택, 빈 파일 목록, 정적 치환 예시, 검사값 기반 분할 진단,
+간단한 소개와 주제별 도움말, 스크롤 여백을 개선했다. 고정 경로와 기존 설정 키는 보존하고
+선택 모드만 워커에 전달한다. 분할 허용 범위나 교정·원본 보호 로직을 완화하지 않았다.
+관련 117개, 200% 11개, 실제 임시 복사본 분할·고정 백업·저장 확인 통과. Windows 실창
+제목·스크롤바 좌표·아이콘 핸들·소스 전용 Shell ID 검증. 작업표시줄 최종 아이콘의 시각 검토는
+남아 있다. 기존 app_id/EXE/버전/런처 운영은 그대로다.
+
 [상세 개발 현황](https://github.com/rodetoast/toasty/blob/codex/tagmaster-ui-refresh-20261201/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
