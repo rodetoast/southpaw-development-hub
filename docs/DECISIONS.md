@@ -27,3 +27,9 @@ Qt offscreen 자료는 물리 Windows·배포 EXE 검증을 대신하지 않는�
 실패 시 저장 차단/암묵적 로컬 대체 금지, 실제 백업 하위 트리만 입력 제외한다. 기존 교정 정책과
 app_id/설정·사전/운영 계약은 유지했다. [구현·검증·미검증](https://github.com/rodetoast/toasty/blob/fd2cf886605e26bd50a6c70b9c19be28015416c8/docs/USER_FEEDBACK_IMPLEMENTATION.md).
 위 10MB 보존 문구는 당시 결정 이력이며 현재 개발 소스 정책이 아니다. 운영 EXE는 변경하지 않았다.
+
+같은 날 후속 사용자 결정: (3)의 개발 표시명은 **Aseprite Tag Tools**, 사용자 편집 PNG는 최종
+제품 아이콘으로 확정했다. 원본 바이트/투명도 보존 후 ICO9해상도와 런처 PNG로 변환했다.
+`tag-master`/`AsepriteTagMaster.exe`/저장소/설정·사전·업데이트 계약은 유지한다. 브랜드 표시와
+저장·실행 식별자를 구분하고 운영 카탈로그 변경은 별도 승인으로 남긴다.
+[구현·검증·원본 출처](https://github.com/rodetoast/toasty/blob/12c3f27413953b2bf4e84a9b81d947fd49e4daaf/docs/PRODUCT_IDENTITY_IMPLEMENTATION.md).
