@@ -33,4 +33,15 @@ venv 부재로 배치 환경 생성은 실패했으나 UI_TEST 공유 venv 의�
 [자연 크기 아이콘](https://raw.githubusercontent.com/rodetoast/toasty/12c3f27413953b2bf4e84a9b81d947fd49e4daaf/docs/ui-reviews/product-identity-20261202/icon-sizes.png) ·
 [호환성·검증](https://github.com/rodetoast/toasty/blob/12c3f27413953b2bf4e84a9b81d947fd49e4daaf/docs/PRODUCT_IDENTITY_IMPLEMENTATION.md).
 
+## 시각 도움말 후속 — 2026-12-02
+
+추가 시안88667c7 승인 후 [구현7133619](https://github.com/rodetoast/toasty/commit/713361913f59857ffb5e7796c8a5df9b01d34843),
+[최신 갤러리e82409c](https://github.com/rodetoast/toasty/blob/e82409c3940674a1f78481c29d71c590ff0ddafd/docs/ui-reviews/help-visual-20261202/README.md).
+단일 텍스트 도움말을 독립 규칙 카드/전후 패널·화살표/선택 안내로 개선하고 기술 상세는 접어
+보존했다. 좁은 창은 세로 비교/스크롤, 닫기는 고정. 소개는 기존 그래픽과 규칙별 목적을 제공한다.
+관련13개·신규5개200% 및 문법 검사 통과. 시안의 로컬 HTML 브라우저 열기는 보안 정책으로
+차단되어 실제 브라우저 렌더는 미확인이고, 원문 구조와 실제 Qt 캡처를 구분했다.
+엔진/교정/백업·이미 완료한 설정/저장 확인/직접 분할은 변경하지 않았으며 전체 회귀는 반복하지
+않았다. 버전/제품 빌드/운영 배포 변경 없음.
+
 [상세 개발 현황](https://github.com/rodetoast/toasty/blob/codex/tagmaster-ui-refresh-20261201/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
