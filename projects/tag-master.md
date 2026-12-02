@@ -52,7 +52,17 @@ venv 부재로 배치 환경 생성은 실패했으나 UI_TEST 공유 venv 의�
 간단한 소개와 주제별 도움말, 스크롤 여백을 개선했다. 고정 경로와 기존 설정 키는 보존하고
 선택 모드만 워커에 전달한다. 분할 허용 범위나 교정·원본 보호 로직을 완화하지 않았다.
 관련 117개, 200% 11개, 실제 임시 복사본 분할·고정 백업·저장 확인 통과. Windows 실창
-제목·스크롤바 좌표·아이콘 핸들·소스 전용 Shell ID 검증. 작업표시줄 최종 아이콘의 시각 검토는
-남아 있다. 기존 app_id/EXE/버전/런처 운영은 그대로다.
+제목·스크롤바 좌표·아이콘 핸들·소스 전용 Shell ID 검증. 이후 사용자가 소스 개발판 실사용과
+작업표시줄 아이콘 정상 표시를 확인했다. 기존 app_id/EXE/버전/런처 운영은 그대로다.
+
+## 중첩 태그 안전 분할 — 2026-12-02
+
+[개발 소스 f21d9d2](https://github.com/rodetoast/toasty/commit/f21d9d2b3dfc438cd84f4fedf34d1074d6103142) ·
+[실제 Qt 화면](https://github.com/rodetoast/toasty/blob/f21d9d2b3dfc438cd84f4fedf34d1074d6103142/docs/ui-reviews/nested-tag-split/README.md).
+중첩/겹침은 한 묶음으로 보존하고 자동 최대 개수와 직접 경계에 동일 모델을 적용한다.
+실제 Aseprite API41 합성 태그 순서/범위/속성 및 픽셀·레이어·Duration과 기존 일반 파일
+복사본 검증, 관련118개 및 Qt200% 신규3개 통과. 출력 내부 순서를 호스트가 바꾸면
+재열기 검증에서 전체 미공개한다. 기존 원본 보호·교정·백업·설치 계약 유지.
+사용자의 작업표시줄 확인은 소스 개발판이며, 버전 변경·빌드·운영 배포 없음.
 
 [상세 개발 현황](https://github.com/rodetoast/toasty/blob/codex/tagmaster-ui-refresh-20261201/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
