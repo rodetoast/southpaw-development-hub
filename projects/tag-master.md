@@ -65,4 +65,14 @@ venv 부재로 배치 환경 생성은 실패했으나 UI_TEST 공유 venv 의�
 재열기 검증에서 전체 미공개한다. 기존 원본 보호·교정·백업·설치 계약 유지.
 사용자의 작업표시줄 확인은 소스 개발판이며, 버전 변경·빌드·운영 배포 없음.
 
+## 태그 검수 정확도 — 2026-12-02
+
+[개발 소스 0d1facd](https://github.com/rodetoast/toasty/commit/0d1facdcbe3c4d95da045b0c8fe3527e51dc8c90) ·
+[실제 Qt 화면](https://github.com/rodetoast/toasty/blob/0d1facdcbe3c4d95da045b0c8fe3527e51dc8c90/docs/ui-reviews/tag-review-accuracy/README.md).
+기본 사전 확장 및 Backt/Mutantl 명시화, 사용자 JSON 호환, 숫자/언더바/복합어 보호,
+애매한 표기의 이번 변경/유지/건너뛰기와 선택적 일괄 판단을 적용했다. 관련60개 및
+200% 신규7개, 실제 Aseprite 합성 복사본 재열기·백업·픽셀 불변 검증 통과.
+업무 원본과 전체 목록을 올리지 않았다. 중첩 분할 추가 수동 검증은 사용자 결정으로 보류;
+분할/Loop/백업·런처 및 버전/배포는 유지.
+
 [상세 개발 현황](https://github.com/rodetoast/toasty/blob/codex/tagmaster-ui-refresh-20261201/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
