@@ -3,7 +3,7 @@
 사내 직원이 제작 도구를 설치·실행·업데이트하는 통합 런처입니다.
 
 - **구현 범위** 도구 5개 관리, 서명 카탈로그 검증, GUI·Bootstrap 관리형 교체와 복구, Toast → Rod 전환, 설정과 테마
-- **0.2.4 개발 후보 (2026-12-04)** 업데이트 확인에서 릴리스 노트와 기존 버전 실행·업데이트 선택을 제공합니다. (3) Aseprite Tag Tools RC2의 제품 아이콘과 노트를 적용했습니다. 격리 Windows GUI 갱신·도구 설치 및 보존을 확인했습니다. Rod17의 운영 런처는 0.2.3 / Bootstrap v4입니다. [후보와 검증](https://github.com/rodetoast/creative-group-launcher/blob/7153a2cc53c88637e8a85ab4eccc6b97d5b1d572/docs/UPDATE_DIALOG_0.2.4.ko.md) · [Windows 화면](https://github.com/rodetoast/creative-group-launcher/blob/7153a2cc53c88637e8a85ab4eccc6b97d5b1d572/docs/ui-reviews/0.2.4/README.md).
+- **0.2.4 / Rod18 최종 미서명 후보** 기존 런처 ZIP과 (3) Aseprite Tag Tools 0.5.0 RC4 원본·표준 노트를 통합했습니다. 0.2.3·0.2.4의 도구 업데이트와 데이터 보존, RC4 Windows 실행을 확인했습니다. [최종 후보와 검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/UPDATE_DIALOG_0.2.4.ko.md#rod18-통합-후보-확정).
 - **운영 버전** [0.2.3 / Bootstrap v4 / Rod Latest17](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017)
 - **개발 상태** Rod17에서 PS2ASE를 0.3.7로 갱신했습니다. 런처·Bootstrap 및 다른 네 도구는 Rod16과 동일합니다. 공개 8자산·운영 서명과 Rod16·Toast9 Bridge의 Rod17 조회를 검증했습니다.
 - **다음 단계** 기존 직원은 현재 바로가기에서 업데이트 버튼을 사용합니다. 개별 직원 PC 적용과 전경 전환·작업 표시줄 그룹화는 미확인입니다. [Rod16 공개 검증 기록](https://github.com/rodetoast/creative-group-launcher/blob/9f3e9b4ffcf7b06e88e88142bcab4a5664bfd29e/docs/BOOTSTRAP_V4_0.2.3.ko.md#정식-운영-배포-rod16-2026-11-26)

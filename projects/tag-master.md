@@ -125,6 +125,6 @@ RC3는 [독립 실기동에서 두 레이블 외에 통과](https://github.com/r
 Qt `LanguageChange` 뒤 두 레이블만 초기화되는 문제를 네 진입점에서 재현했고, 명시적인 대화상자 레이블 설정으로 바꿨습니다.
 관련 소스 14개·Windows Qt 150% 6개·패키지 및 인증 Draft 재다운로드 검증을 통과했습니다.
 [RC4 및 독립 Windows 재검증 인계](https://github.com/rodetoast/toasty/blob/f75f12ec10c7e686954d1559b75dedb0d0027faa/docs/releases/V0.5.0_RC4_HANDOFF.ko.md).
-RC4 실기동 및 실제 표시 재확인 대기. 이전 검수·백업·저장 결과 재사용, 운영 서명·카탈로그·정식 배포 없음.
+RC4 독립 Windows 실기동과 네 선택창 한글 표기 재확인 통과, 이슈 #4 종료. [독립 검증](https://github.com/rodetoast/southpaw-development-hub/issues/4#issuecomment-7403819988) · [Rod18 미서명 통합 후보](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/UPDATE_DIALOG_0.2.4.ko.md#rod18-통합-후보-확정). 런처 격리 갱신·RC4 실행·사전/설정/로그 보존을 확인했고 운영은 0.4.0입니다.
 
 [상세 개발 현황](https://github.com/rodetoast/toasty/blob/f75f12ec10c7e686954d1559b75dedb0d0027faa/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
