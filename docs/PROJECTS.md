@@ -26,7 +26,7 @@
 
 | 프로그램 | 런처 app_id | 운영 버전 | 개발 상태 | 상세 |
 | --- | --- | --- | --- | --- |
-| [Southpaw 도구 런처](../projects/launcher.md) | `creative-group-launcher` | 0.2.3 | Bootstrap v4 및 GUI 유지. Rod Latest17의 공개 8자산과 Rod16·Toast9 Bridge 조회 호환성 검증. | [상세](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PROJECT_STATUS.md) |
+| [Southpaw 도구 런처](../projects/launcher.md) | `creative-group-launcher` | 0.2.3 | 0.2.4 미서명 후보. 변경 내역 및 기존 버전 실행 선택, Windows 격리 업데이트 확인. 운영 Rod17 / Bootstrap v4 유지. | [후보](https://github.com/rodetoast/creative-group-launcher/blob/7153a2cc53c88637e8a85ab4eccc6b97d5b1d572/docs/UPDATE_DIALOG_0.2.4.ko.md) · [상세](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PROJECT_STATUS.md) |
 | [TileNamer](../projects/tilenamer.md) | `tilenamer` | 0.1.6 RC3 | RC3 운영. 배포 기록에서 실행에 필요한 내장 규칙 데이터를 포함합니다. | [상세](https://github.com/rodetoast/TileNamer/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 | [ase_viewer](../projects/ase-viewer.md) | `ase-viewer` | 0.5.8.4 | 0.5.8.5 개발 소스에 Viewport Quick Inspector를 추가했습니다. 운영은 0.5.8.4입니다. | [상세](https://github.com/rodetoast/toastie/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 | [Aseprite Tag Tools](../projects/tag-master.md) | `tag-master` | 0.4.0 | v0.5.0 RC2 `54ea6e2`: 파일 대화상자 개선, 후보 구성/해시 확인 및 인증 Draft 운송. 독립 Windows EXE 시험 대기. 운영 변경 없음. | [RC2 인계](https://github.com/rodetoast/toasty/blob/7a0f57750e01a6c56258dab63d23bf9fe7696984/docs/releases/V0.5.0_RC2_HANDOFF.ko.md) |
