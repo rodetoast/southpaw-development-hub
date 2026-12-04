@@ -84,4 +84,13 @@ venv 부재로 배치 환경 생성은 실패했으나 UI_TEST 공유 venv 의�
 크기 메인440×760/리포트1200×800 및 새 다크 팝업 확인. 관련57개·200% 신규7개·실제
 합성 복사본 백업/재열기 통과. 후보 생성·사전/분할 엔진 및 버전·런처·운영 배포 변경 없음.
 
+## Windows 실사용 UI 후속 (2026-12-04)
+
+[개발 소스 186269f](https://github.com/rodetoast/toasty/commit/186269f2d6cd3f2b3f064bdedfdfd7780a3193b6) ·
+[실제 Qt 화면](https://github.com/rodetoast/toasty/blob/186269f2d6cd3f2b3f064bdedfdfd7780a3193b6/docs/ui-reviews/windows-ui-fixes-20261204/README.md).
+440×340 도움말 목록과 같은 창에서 주제별 확장·복귀, 메인 단어 바꾸기 및 사전 오타 규칙
+입력 글자 잘림 수정, 자동 분할 태그 목록 스크롤 및 안전 경계/출력 색상 표시.
+관련 65개, Windows Qt와 오프스크린 200%에서 각각 신규 4개 통과.
+엔진·사용자 데이터·버전·빌드·운영 배포 변경 없음.
+
 [상세 개발 현황](https://github.com/rodetoast/toasty/blob/codex/tagmaster-ui-refresh-20261201/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
