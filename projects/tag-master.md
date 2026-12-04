@@ -117,6 +117,14 @@ RC1 결과는 이력으로 보존합니다. RC2는 이후 별도 Windows PC에�
 관련 소스 14개, Windows Qt 150% 6개, PE/ZIP 검사 및 인증 Draft 재다운로드 검증 통과.
 [RC3 독립 PC 및 런처 인계](https://github.com/rodetoast/toasty/blob/eb9ec292b1e6e44270febcd4f9ca5cd5282a4f80/docs/releases/V0.5.0_RC3_HANDOFF.ko.md) ·
 [표준 사용자용 업데이트 내역](https://github.com/rodetoast/toasty/blob/c2c873fdce13a9c5772d05c651e47d37069310f2/docs/release-notes/0.5.0.md).
-RC3 EXE 실기동 재검증 대기, RC1·RC2 보존. 운영 0.4.0·Latest·서명·카탈로그는 유지합니다.
+RC3는 [독립 실기동에서 두 레이블 외에 통과](https://github.com/rodetoast/southpaw-development-hub/issues/4#issuecomment-7403095023)했습니다. RC1·RC2와 운영 0.4.0은 보존합니다.
 
-[상세 개발 현황](https://github.com/rodetoast/toasty/blob/eb9ec292b1e6e44270febcd4f9ca5cd5282a4f80/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
+## v0.5.0 RC4 파일 선택창 한글화 (2026-12-04)
+
+`0.5.0-rc4-e2a5608`, [빌드 `e2a5608`](https://github.com/rodetoast/toasty/commit/e2a5608b9aa315d1899d8292294381e21acbf92a).
+Qt `LanguageChange` 뒤 두 레이블만 초기화되는 문제를 네 진입점에서 재현했고, 명시적인 대화상자 레이블 설정으로 바꿨습니다.
+관련 소스 14개·Windows Qt 150% 6개·패키지 및 인증 Draft 재다운로드 검증을 통과했습니다.
+[RC4 및 독립 Windows 재검증 인계](https://github.com/rodetoast/toasty/blob/f75f12ec10c7e686954d1559b75dedb0d0027faa/docs/releases/V0.5.0_RC4_HANDOFF.ko.md).
+RC4 실기동 및 실제 표시 재확인 대기. 이전 검수·백업·저장 결과 재사용, 운영 서명·카탈로그·정식 배포 없음.
+
+[상세 개발 현황](https://github.com/rodetoast/toasty/blob/f75f12ec10c7e686954d1559b75dedb0d0027faa/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
