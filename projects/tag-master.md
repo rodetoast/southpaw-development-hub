@@ -108,6 +108,15 @@ ZIP 압축·해시·필수 경로와 보존 대상 선정 통과. `tag-master`, 
 파일·폴더 선택창의 22px 선형 탐색 아이콘/활성 대비/한국어/다크 캡션을 개선했습니다.
 소스 관련 27개와 Windows Qt 기본/200% 각각 4개, 패키지 구성 및 인증 Draft 재다운로드 해시가 통과했습니다.
 [합성 픽스처, 후보 해시, 시험절차 및 런처 자료](https://github.com/rodetoast/toasty/blob/7a0f57750e01a6c56258dab63d23bf9fe7696984/docs/releases/V0.5.0_RC2_HANDOFF.ko.md).
-RC1 결과는 이력으로 보존하며 RC2 EXE는 개발 PC에서 실행하지 않았습니다. 실제 RC2 검증은 별도 Windows 테스트 PC 대기, 운영 0.4.0 유지.
+RC1 결과는 이력으로 보존합니다. RC2는 이후 별도 Windows PC에서 [핵심 기능·저장·백업 검증을 통과](https://github.com/rodetoast/southpaw-development-hub/issues/4)했습니다.
 
-[상세 개발 현황](https://github.com/rodetoast/toasty/blob/7a0f57750e01a6c56258dab63d23bf9fe7696984/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
+## v0.5.0 RC3 최종 후보 및 시험 인계 (2026-12-04)
+
+`0.5.0-rc3-c2c873f`, [빌드 `c2c873f`](https://github.com/rodetoast/toasty/commit/c2c873fdce13a9c5772d05c651e47d37069310f2).
+이슈 #4의 파일 창 한글 레이블·취소 안내·16×16 합성 파일 문서 및 Windows EXE 버전 속성을 개선했습니다.
+관련 소스 14개, Windows Qt 150% 6개, PE/ZIP 검사 및 인증 Draft 재다운로드 검증 통과.
+[RC3 독립 PC 및 런처 인계](https://github.com/rodetoast/toasty/blob/eb9ec292b1e6e44270febcd4f9ca5cd5282a4f80/docs/releases/V0.5.0_RC3_HANDOFF.ko.md) ·
+[표준 사용자용 업데이트 내역](https://github.com/rodetoast/toasty/blob/c2c873fdce13a9c5772d05c651e47d37069310f2/docs/release-notes/0.5.0.md).
+RC3 EXE 실기동 재검증 대기, RC1·RC2 보존. 운영 0.4.0·Latest·서명·카탈로그는 유지합니다.
+
+[상세 개발 현황](https://github.com/rodetoast/toasty/blob/eb9ec292b1e6e44270febcd4f9ca5cd5282a4f80/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
