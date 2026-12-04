@@ -31,7 +31,7 @@
 | [ase_viewer](../projects/ase-viewer.md) | `ase-viewer` | 0.5.8.4 | 0.5.8.5 개발 소스에 Viewport Quick Inspector를 추가했습니다. 운영은 0.5.8.4입니다. | [상세](https://github.com/rodetoast/toastie/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 | [Aseprite Tag Tools](../projects/tag-master.md) | `tag-master` | 0.5.0 | 검증된 RC4 원본을 Rod18에 정식 공개했습니다. 기존 식별자와 사용자 데이터 계약 유지. | [Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018) · [독립 검증](https://github.com/rodetoast/southpaw-development-hub/issues/4#issuecomment-7403819988) |
 | [Photoshop ↔ Aseprite](../projects/ps2ase.md) | `ps2ase` | 0.3.7 | 기존 검증 RC3가 Rod17에 정식 공개됐습니다. 기존 바로가기 보존. | [Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017) · [검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md#rod17-운영-배포-2026-12-01) |
-| [Pivot_Fixer](../projects/pivot-fixer.md) | `pivot-fixer` | 0.3.3 | 0.3.3 운영 및 선별 개발 체크포인트를 확인했습니다. 후속 바이너리는 미확인입니다. | [상세](https://github.com/rodetoast/Pivot-Fixer/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
+| [Pivot_Fixer](../projects/pivot-fixer.md) | `pivot-fixer` | 0.3.3 | 처리 엔진 및 진단 분리, 실제 Aseprite 포함 14개 소스 시험 통과. 운영 변경 없음. | [상세](https://github.com/rodetoast/Pivot-Fixer/blob/0e0152c5c49f314172ddb8d16ce1424a7a1b8ec1/docs/PROJECT_STATUS.md) |
 | [Pixel Effect Maker](../projects/pixel-effect-maker.md) | 미확정 | 등록 없음 | 소스 0.0.25 Early Preview입니다. 운영 카탈로그 및 독립 Latest Release는 확인되지 않았습니다. | [상세](https://github.com/rodetoast/Pixel_Effect_Maker/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 
 ## 로컬 프로젝트 및 지원 저장소
