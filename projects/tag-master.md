@@ -102,4 +102,12 @@ ZIP 압축·해시·필수 경로와 보존 대상 선정 통과. `tag-master`, 
 [직원용 한글 요약과 상세 릴리스 노트](https://github.com/rodetoast/toasty/blob/e3b271b58a6147034e162fd1da5803e358b8eb0b/docs/releases/V0.5.0_RELEASE_NOTES.ko.md).
 독립 Windows 설치/업데이트·롤백 검증 대기. 운영 0.4.0 유지, 서명/카탈로그/정식 게시 없음.
 
-[상세 개발 현황](https://github.com/rodetoast/toasty/blob/e3b271b58a6147034e162fd1da5803e358b8eb0b/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
+## v0.5.0 RC2 독립 테스트 PC 인계 (2026-12-04)
+
+`0.5.0-rc2-54ea6e2`, [빌드 커밋](https://github.com/rodetoast/toasty/commit/54ea6e25ead8fee1bde3bfd8482847fdb9b9df61).
+파일·폴더 선택창의 22px 선형 탐색 아이콘/활성 대비/한국어/다크 캡션을 개선했습니다.
+소스 관련 27개와 Windows Qt 기본/200% 각각 4개, 패키지 구성 및 인증 Draft 재다운로드 해시가 통과했습니다.
+[합성 픽스처, 후보 해시, 시험절차 및 런처 자료](https://github.com/rodetoast/toasty/blob/7a0f57750e01a6c56258dab63d23bf9fe7696984/docs/releases/V0.5.0_RC2_HANDOFF.ko.md).
+RC1 결과는 이력으로 보존하며 RC2 EXE는 개발 PC에서 실행하지 않았습니다. 실제 RC2 검증은 별도 Windows 테스트 PC 대기, 운영 0.4.0 유지.
+
+[상세 개발 현황](https://github.com/rodetoast/toasty/blob/7a0f57750e01a6c56258dab63d23bf9fe7696984/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
