@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<rect width="1000" height="760" rx="12" fill="#151822"/>
+<g font-family="Pretendard,Segoe UI,Arial,sans-serif" fill="#F5F3FF" font-size="15">
+<text x="28" y="40" font-size="25" font-weight="600">Southpaw Design System</text><text x="28" y="64" fill="#B7B9CB">Component reference · illustrative, not a running application</text>
+<g transform="translate(28 88)">
+<rect x="0" width="122" height="53" rx="5" fill="#151822" stroke="#50566E"/><text x="0" y="73" font-size="13">Background</text><text x="0" y="91" font-size="12" fill="#B7B9CB">#151822</text><rect x="135" width="122" height="53" rx="5" fill="#202432" stroke="#50566E"/><text x="135" y="73" font-size="13">Surface</text><text x="135" y="91" font-size="12" fill="#B7B9CB">#202432</text><rect x="270" width="122" height="53" rx="5" fill="#393E51" stroke="#50566E"/><text x="270" y="73" font-size="13">Border</text><text x="270" y="91" font-size="12" fill="#B7B9CB">#393E51</text><rect x="405" width="122" height="53" rx="5" fill="#50566E" stroke="#50566E"/><text x="405" y="73" font-size="13">Control</text><text x="405" y="91" font-size="12" fill="#B7B9CB">#50566E</text><rect x="540" width="122" height="53" rx="5" fill="#7146BD" stroke="#50566E"/><text x="540" y="73" font-size="13">Primary</text><text x="540" y="91" font-size="12" fill="#B7B9CB">#7146BD</text><rect x="675" width="122" height="53" rx="5" fill="#302743" stroke="#50566E"/><text x="675" y="73" font-size="13">Selected</text><text x="675" y="91" font-size="12" fill="#B7B9CB">#302743</text><rect x="810" width="122" height="53" rx="5" fill="#C5B6FF" stroke="#50566E"/><text x="810" y="73" font-size="13">Focus</text><text x="810" y="91" font-size="12" fill="#B7B9CB">#C5B6FF</text>
+</g>
+<rect x="28" y="207" width="944" height="240" rx="7" fill="#202432" stroke="#393E51"/>
+<text x="46" y="234" font-size="17" font-weight="600">Controls · clear action hierarchy</text>
+<g transform="translate(46 252)">
+<rect width="178" height="36" rx="6" fill="#7146BD"/><text x="89" y="23" text-anchor="middle">Apply corrections</text>
+<rect x="192" width="145" height="36" rx="6" fill="#202432" stroke="#50566E"/><text x="264" y="23" text-anchor="middle">+ Add files</text>
+<rect x="351" width="145" height="36" rx="6" fill="#1B1E2B" stroke="#393E51"/><text x="423" y="23" text-anchor="middle" fill="#9296AC">Unavailable</text>
+<rect x="510" width="133" height="36" rx="6" fill="#302743" stroke="#9F87E4"/><text x="576" y="23" text-anchor="middle">PNG</text>
+<rect x="649" width="133" height="36" rx="6" fill="#202432" stroke="#50566E"/><text x="715" y="23" text-anchor="middle">Aseprite</text>
+<text x="0" y="61" fill="#B7B9CB" font-size="13">Primary</text><text x="192" y="61" fill="#B7B9CB" font-size="13">Secondary</text><text x="351" y="61" fill="#B7B9CB" font-size="13">Disabled</text><text x="510" y="61" fill="#B7B9CB" font-size="13">Selected mode / other mode</text>
+<text y="105">X offset</text><rect x="88" y="83" width="120" height="32" rx="5" fill="#151822" stroke="#C5B6FF"/><text x="100" y="104">4 px</text><path d="M187 95l5 -5 5 5m-10 7 5 5 5 -5" stroke="#B7B9CB" fill="none"/>
+<rect x="235" y="90" width="16" height="16" rx="3" fill="#7146BD" stroke="#C5B6FF"/><path d="M239 98l4 4 5 -8" fill="none" stroke="#fff" stroke-width="2"/><text x="259" y="104">Preserve source</text>
+<rect x="420" y="90" width="16" height="16" rx="3" fill="#151822" stroke="#9296AC"/><text x="444" y="104">Overwrite</text>
+<text y="154" fill="#B7B9CB">Actual target: 3 files</text><text x="235" y="154" fill="#8ED4B4">✓ Saved · source preserved</text><text x="510" y="154" fill="#FFD29B">! Confirmation needed</text>
+</g>
+<rect x="28" y="463" width="290" height="269" rx="7" fill="#202432" stroke="#393E51"/>
+<text x="44" y="491" font-size="17" font-weight="600">Files</text><text x="300" y="491" text-anchor="end" fill="#B7B9CB" font-size="13">3 files · 2 checked</text>
+<rect x="44" y="508" width="258" height="38" rx="4" fill="#302743"/><g font-size="14"><text x="54" y="532" fill="#C5B6FF">☑</text><text x="78" y="532">Idle.aseprite</text><text x="54" y="570" fill="#B7B9CB">☑</text><text x="78" y="570">Walk.aseprite</text><text x="54" y="608" fill="#B7B9CB">□</text><text x="78" y="608">Attack.aseprite</text></g>
+<text x="44" y="701" font-size="13" fill="#B7B9CB">Selection ≠ checked targets</text>
+<rect x="334" y="463" width="638" height="269" rx="7" fill="#202432" stroke="#393E51"/>
+<text x="352" y="491" font-size="17" font-weight="600">Preview / result</text><text x="954" y="491" text-anchor="end" fill="#B7B9CB" font-size="13">Fit · 1× · 2× · 4×</text>
+<defs><pattern id="checker" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#272C3B"/><path d="M0 0h12v12H0zM12 12h12v12H12z" fill="#303548"/></pattern></defs>
+<text x="352" y="516" font-size="13" fill="#B7B9CB">Original</text><text x="657" y="516" font-size="13" fill="#B7B9CB">Expected result</text>
+<rect x="352" y="526" width="298" height="135" fill="url(#checker)" stroke="#393E51"/><path d="M501 526v135M352 594h298" stroke="#B7B9CB" stroke-dasharray="4 5" opacity=".55"/><g transform="translate(459 553)" fill="#B7B9CB"><path d="M12 0h24v12h12v24H36v12H12V36H0V12h12z"/></g><rect x="657" y="526" width="298" height="135" fill="url(#checker)" stroke="#393E51"/><path d="M806 526v135M657 594h298" stroke="#B7B9CB" stroke-dasharray="4 5" opacity=".55"/><g transform="translate(782 546)" fill="#B7B9CB"><path d="M12 0h24v12h12v24H36v12H12V36H0V12h12z"/></g>
+<text x="352" y="684" font-size="13" fill="#B7B9CB">64 × 64 px</text><text x="657" y="684" font-size="13" fill="#B7B9CB">64 × 64 px</text>
+<text x="352" y="711" font-size="13" fill="#B7B9CB">Same scale · expected output is not a saved file</text>
+</g></svg>
