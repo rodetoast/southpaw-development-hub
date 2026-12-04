@@ -3,6 +3,8 @@
 2026-12-01 · 공통 UI/UX 설계 참고 기준 · PS2ASE의 실제 개선 및 런처 스타일을 다른 도구로 확장하기 위한 자료.
 최초 적용 대상: [(3) Aseprite TagMaster 인계](https://github.com/rodetoast/toasty/blob/3793350cd06874e7e79138cb9bc1ee8fc8ba33c3/docs/design-references/southpaw-ui-refresh/README.md). 이 가이드는 개별 프로그램의 기능 변경, 프레임워크 전환, 최종 디자인 확정 또는 운영 배포 승인이 아니다. 기존 [공통 개발 지침](DEVELOPMENT_RULES.md)과 [유지하는 개발 결정](DECISIONS.md)을 보완하는 시각·사용성 참고 문서다.
 
+공통 디자인 철학, 상세 구성 요소, 실제 화면 예시 및 사용자 디자인 결정은 [Southpaw Design System 자료실](design-system/README.md)을 함께 참조합니다. 기존 토큰과 기능별 적용 기준은 이 문서에서 유지합니다.
+
 ## 1. 원본과 실제 화면
 
 런처의 글꼴·시각 토큰을 PS2ASE에 적용하고, 작업 중심 레이아웃, 초기 설정, 맥락형 도움말, 오류와 안전 상태, 실제 파일 기반 실습을 개선했다. 기준은 운영 0.3.7의 제품 소스 [ac0d5d9](https://github.com/rodetoast/PS2ASE/blob/ac0d5d96c4f33859f18e191e3eef63cc280fd1f2/bridge_ui.py)이며, 아래 캡처는 그 소스에 보존된 개발 단계별 실제 Qt UI이다. 모든 이미지가 최종 운영 EXE 캡처인 것은 아니다.
