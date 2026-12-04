@@ -4,6 +4,8 @@ Southpaw Games 내부 제작 도구의 공통 개발 원칙, 프로젝트 진행
 
 [AI 시작 안내](docs/AI_START_HERE.md) · [공통 개발 지침](docs/DEVELOPMENT_RULES.md) · [배포 절차](docs/RELEASE_GUIDE.md) · [주요 결정](docs/DECISIONS.md)
 
+[Southpaw Design System — 공통 디자인 자료실](docs/design-system/README.md) · [실제 화면과 디자인 기록](docs/design-system/REFERENCES.md)
+
 [협업 게시판](https://github.com/rodetoast/southpaw-development-hub/issues) · [프로젝트 간 질문과 기술 공유 규칙](docs/COLLABORATION.md)
 
 - [Southpaw 도구 런처](projects/launcher.md) · QML 0.2.2, Rod 카탈로그15와 Toast 호환 카탈로그9
