@@ -93,4 +93,13 @@ venv 부재로 배치 환경 생성은 실패했으나 UI_TEST 공유 venv 의�
 관련 65개, Windows Qt와 오프스크린 200%에서 각각 신규 4개 통과.
 엔진·사용자 데이터·버전·빌드·운영 배포 변경 없음.
 
-[상세 개발 현황](https://github.com/rodetoast/toasty/blob/codex/tagmaster-ui-refresh-20261201/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
+## v0.5.0 로컬 배포 후보 (2026-12-04)
+
+`0.5.0-rc1-f60b609`, [빌드 소스 `f60b609`](https://github.com/rodetoast/toasty/commit/f60b60943abaade36e6e3ee7fb725a6df52dfa23).
+실제 Windows EXE로 합성 복사본 검수·판단·고정 폴더 백업·저장 후 재열기 및 기존 사전/설정 호환을 확인했습니다.
+ZIP 압축·해시·필수 경로와 보존 대상 선정 통과. `tag-master`, `AsepriteTagMaster.exe`, onefile, 기존 보존 계약 유지.
+[런처 표시명·아이콘·소개 및 인계](https://github.com/rodetoast/toasty/blob/e3b271b58a6147034e162fd1da5803e358b8eb0b/docs/releases/V0.5.0_LAUNCHER_HANDOFF.ko.md) ·
+[직원용 한글 요약과 상세 릴리스 노트](https://github.com/rodetoast/toasty/blob/e3b271b58a6147034e162fd1da5803e358b8eb0b/docs/releases/V0.5.0_RELEASE_NOTES.ko.md).
+독립 Windows 설치/업데이트·롤백 검증 대기. 운영 0.4.0 유지, 서명/카탈로그/정식 게시 없음.
+
+[상세 개발 현황](https://github.com/rodetoast/toasty/blob/e3b271b58a6147034e162fd1da5803e358b8eb0b/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)
