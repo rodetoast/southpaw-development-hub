@@ -2,12 +2,12 @@
 
 2026-12-02 사용자 확정 개발 표시명. 이전 AsepriteTagMaster와 같은 제품이며 app_id
 `tag-master`, 실행 파일 `AsepriteTagMaster.exe`, 저장소와 사용자 데이터/업데이트 계약은 유지합니다.
-운영 카탈로그의 기존 표시명·아이콘은 아직 변경하지 않았습니다.
+Rod18은 확정 표시명과 아이콘, 표준 릴리스 노트를 사용합니다.
 
 애니메이터가 Aseprite 태그 이름과 속성을 규칙에 맞춰 일괄 검수·수정합니다.
 
 - **구현 범위** 파일 일괄 불러오기, 규칙·사전 기반 검수, 변경 미리보기와 개별 적용 선택. 개발 소스는 용량 제한 없는 자동 개수/직접 태그 경계 분할과 원본·출력 검증, 원본 옆/고정 폴더 백업을 포함합니다.
-- **운영 버전** 0.4.0
+- **운영 버전** [0.5.0 / Rod18](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018) · `0.5.0-rc4-e2a5608`
 - **개발 상태** 소스 표시 버전은 0.4.0이나 운영 EXE와 다릅니다. [UI 개발 브랜치](https://github.com/rodetoast/toasty/tree/codex/tagmaster-ui-refresh-20261201)의 [확정 제품명·아이콘 구현8c8c85a](https://github.com/rodetoast/toasty/commit/8c8c85ab80359cd5f472e7eea0ba05c9ecb87db9), [검증·갤러리12c3f27](https://github.com/rodetoast/toasty/commit/12c3f27413953b2bf4e84a9b81d947fd49e4daaf)를 반영했습니다. 원본 dirty 소스와 기존 운영본은 보존했고 후속 EXE/ZIP은 만들지 않았습니다.
 - **다음 단계** GPT 이미지 검토, 독립 Windows 물리 입력·네이티브 창 시각/DPI, 큰 실제 리소스 성능 및 네트워크/실제 ACL 백업 확인. 의심 사전 단어/AttackEnd 표기/Loop 인식 확대는 사용자 결정 대기입니다. 새 버전·빌드·운영 배포는 별도 승인입니다.
 - **1차 UI 이력 (2026-12-01)** 공통 테마, 파일 중심 작업 공간·치환 예시, 읽기 전용 리포트·선택 동기화, 사전 검색과 사용자 영구 오타 규칙, 제안 단어 등록·이번 검수 무시, 분할 프레임 막대, 소개·설정。신규13/GUI23/엔진52 및 기존 회귀, 실제 Aseprite 임시 복사본 분할·저장·백업 통과.
@@ -125,6 +125,6 @@ RC3는 [독립 실기동에서 두 레이블 외에 통과](https://github.com/r
 Qt `LanguageChange` 뒤 두 레이블만 초기화되는 문제를 네 진입점에서 재현했고, 명시적인 대화상자 레이블 설정으로 바꿨습니다.
 관련 소스 14개·Windows Qt 150% 6개·패키지 및 인증 Draft 재다운로드 검증을 통과했습니다.
 [RC4 및 독립 Windows 재검증 인계](https://github.com/rodetoast/toasty/blob/f75f12ec10c7e686954d1559b75dedb0d0027faa/docs/releases/V0.5.0_RC4_HANDOFF.ko.md).
-RC4 독립 Windows 실기동과 네 선택창 한글 표기 재확인 통과, 이슈 #4 종료. [독립 검증](https://github.com/rodetoast/southpaw-development-hub/issues/4#issuecomment-7403819988) · [Rod18 미서명 통합 후보](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/UPDATE_DIALOG_0.2.4.ko.md#rod18-통합-후보-확정). 런처 격리 갱신·RC4 실행·사전/설정/로그 보존을 확인했고 운영은 0.4.0입니다.
+RC4 독립 Windows 실기동과 네 선택창 한글 표기 재확인 통과, 이슈 #4 종료. [독립 검증](https://github.com/rodetoast/southpaw-development-hub/issues/4#issuecomment-7403819988) · [Rod18 배포 전 검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/UPDATE_DIALOG_0.2.4.ko.md#rod18-통합-후보-확정). 런처 격리 갱신·RC4 실행·사전/설정/로그 보존을 확인했습니다. 원본 RC4를 Rod18에 게시하고 공개 자산·서명을 확인했습니다. [배포 기록](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/UPDATE_DIALOG_0.2.4.ko.md#rod18-정식-배포).
 
 [상세 개발 현황](https://github.com/rodetoast/toasty/blob/f75f12ec10c7e686954d1559b75dedb0d0027faa/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](../docs/PROJECTS.md)

@@ -3,9 +3,9 @@
 사내 직원이 제작 도구를 설치·실행·업데이트하는 통합 런처입니다.
 
 - **구현 범위** 도구 5개 관리, 서명 카탈로그 검증, GUI·Bootstrap 관리형 교체와 복구, Toast → Rod 전환, 설정과 테마
-- **0.2.4 / Rod18 최종 미서명 후보** 기존 런처 ZIP과 (3) Aseprite Tag Tools 0.5.0 RC4 원본·표준 노트를 통합했습니다. 0.2.3·0.2.4의 도구 업데이트와 데이터 보존, RC4 Windows 실행을 확인했습니다. [최종 후보와 검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/UPDATE_DIALOG_0.2.4.ko.md#rod18-통합-후보-확정).
-- **운영 버전** [0.2.3 / Bootstrap v4 / Rod Latest17](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017)
-- **개발 상태** Rod17에서 PS2ASE를 0.3.7로 갱신했습니다. 런처·Bootstrap 및 다른 네 도구는 Rod16과 동일합니다. 공개 8자산·운영 서명과 Rod16·Toast9 Bridge의 Rod17 조회를 검증했습니다.
+- **Rod18 통합 배포** 런처 0.2.4와 (3) Aseprite Tag Tools 0.5.0을 공개했습니다. [공개 자산과 운영 검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/UPDATE_DIALOG_0.2.4.ko.md#rod18-정식-배포).
+- **운영 버전** [0.2.4 / Bootstrap v4 / Rod Latest18](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018)
+- **검증** Draft와 공개 HTTPS의 8자산·운영 서명·순번 및 Rod17과 Toast9 Bridge 조회 호환성을 확인했습니다. Bootstrap v4와 다른 도구 4개의 운영 자산은 Rod17과 같습니다.
 - **다음 단계** 기존 직원은 현재 바로가기에서 업데이트 버튼을 사용합니다. 개별 직원 PC 적용과 전경 전환·작업 표시줄 그룹화는 미확인입니다. [Rod16 공개 검증 기록](https://github.com/rodetoast/creative-group-launcher/blob/9f3e9b4ffcf7b06e88e88142bcab4a5664bfd29e/docs/BOOTSTRAP_V4_0.2.3.ko.md#정식-운영-배포-rod16-2026-11-26)
 - **시각 검토 자료** 공식 회사 심볼은 헤더에 적용하고 기존 제품 아이콘은 제목 표시줄에 유지했습니다. [0.2.2 헤더 변경 전후 갤러리](https://github.com/rodetoast/creative-group-launcher/blob/8bb91efeeb0b67f948309eeb379cc7c37f245321/docs/ui-reviews/header-branding/README.md) · [변경 후 다크 100% 대표 PNG](https://raw.githubusercontent.com/rodetoast/creative-group-launcher/8bb91efeeb0b67f948309eeb379cc7c37f245321/docs/ui-reviews/header-branding/after-dark-100.png)
 - **작업 공간 검토** [Windows 갤러리](https://github.com/rodetoast/creative-group-launcher/blob/89b3b28f5c20f0834a97aa2781156da310bb8c91/docs/ui-reviews/workspace-refinement-20261125/README.md) · [실행 중 도구 상세 PNG](https://raw.githubusercontent.com/rodetoast/creative-group-launcher/89b3b28f5c20f0834a97aa2781156da310bb8c91/docs/ui-reviews/workspace-refinement-20261125/running-detail.png). 도구 상태는 합성 자료입니다.
