@@ -4,8 +4,8 @@
 
 - **구현 범위** 피벗과 캔버스 일괄 보정, Aseprite 레이어 이동 및 보정 복사본
 - **운영 버전** 0.3.3
-- **개발 상태** 중앙 검토 후 대상을 현재 파일/체크 배치로 구분하고, 숨긴 체크·취합 경로·좁은 검사기를 마감했습니다. 관련 Qt 고유 6개 시험 통과. 운영 0.3.3.
-- **다음 단계** 배포 전 Windows 물리 드롭, 실제 모니터 DPI 전환, 네이티브 저장 위치 및 주요 작업 흐름을 위험 기반으로 확인합니다.
+- **개발 상태** 실사용 UX 2차를 개발 브랜치에 반영. 320×320 미리보기와 시간축, 작업 대상·저장 설정, 분석·일괄 확인, 설정·도움말, 편집/파일 이력을 개선했습니다. 실제 Aseprite CLI, 격리 파일 검증과 Qt offscreen/200% 모사를 각각 확인했습니다.
+- **다음 단계** 실제 Windows 제목 표시줄·물리 드롭·모니터 DPI·실사용 저장 경로를 검증합니다. PNG 원본 이름 변경의 파일 취소는 미지원. 제품명·아이콘, 패키징과 운영 배포는 별도 승인입니다.
 - **확인일** 2026-12-07
 
-[상세 개발 현황](https://github.com/rodetoast/Pivot-Fixer/blob/5d315b2713a6290d658877b045e9a07565e48b2c/docs/PROJECT_STATUS.md) · [실제 구현 화면과 검증](https://github.com/rodetoast/Pivot-Fixer/blob/5d315b2713a6290d658877b045e9a07565e48b2c/docs/ui-reviews/qt-final-polish/README.md) · [소스 저장소](https://github.com/rodetoast/Pivot-Fixer) · [프로젝트 목록](../docs/PROJECTS.md)
+[상세 개발 현황](https://github.com/rodetoast/Pivot-Fixer/blob/0582d45242e0f13788360c7f17346ed15cf630f2/docs/PROJECT_STATUS.md) · [실제 구현 화면과 검증](https://github.com/rodetoast/Pivot-Fixer/blob/0582d45242e0f13788360c7f17346ed15cf630f2/docs/ui-reviews/pivot-ux-02/README.md) · [소스 저장소](https://github.com/rodetoast/Pivot-Fixer) · [프로젝트 목록](../docs/PROJECTS.md)
