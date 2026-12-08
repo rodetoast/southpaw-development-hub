@@ -6,7 +6,7 @@
 - **Rod18 통합 배포** 런처 0.2.4와 (3) Aseprite Tag Tools 0.5.0을 공개했습니다. [공개 자산과 운영 검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/UPDATE_DIALOG_0.2.4.ko.md#rod18-정식-배포).
 - **운영 버전** [0.2.4 / Bootstrap v4 / Rod Latest18](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018)
 - **검증** Draft와 공개 HTTPS의 8자산·운영 서명·순번 및 Rod17과 Toast9 Bridge 조회 호환성을 확인했습니다. Bootstrap v4와 다른 도구 4개의 운영 자산은 Rod17과 같습니다.
-- **다음 단계** 기존 직원은 현재 바로가기에서 업데이트 버튼을 사용합니다. 개별 직원 PC 적용과 전경 전환·작업 표시줄 그룹화는 미확인입니다. [Rod16 공개 검증 기록](https://github.com/rodetoast/creative-group-launcher/blob/9f3e9b4ffcf7b06e88e88142bcab4a5664bfd29e/docs/BOOTSTRAP_V4_0.2.3.ko.md#정식-운영-배포-rod16-2026-11-26)
+- **다음 개발 주기** [#5 설치 완료 안내 실행](https://github.com/rodetoast/southpaw-development-hub/issues/5)·[#6 바탕화면 링크 미표시](https://github.com/rodetoast/southpaw-development-hub/issues/6). #5의 소스 원인은 확인했고 #6의 실제 생성 경로와 Explorer 경로는 미확인입니다. Rod18을 유지하고 핫픽스는 보류합니다. 직원별 적용과 작업 표시줄 그룹화는 미확인입니다.
 - **시각 검토 자료** 공식 회사 심볼은 헤더에 적용하고 기존 제품 아이콘은 제목 표시줄에 유지했습니다. [0.2.2 헤더 변경 전후 갤러리](https://github.com/rodetoast/creative-group-launcher/blob/8bb91efeeb0b67f948309eeb379cc7c37f245321/docs/ui-reviews/header-branding/README.md) · [변경 후 다크 100% 대표 PNG](https://raw.githubusercontent.com/rodetoast/creative-group-launcher/8bb91efeeb0b67f948309eeb379cc7c37f245321/docs/ui-reviews/header-branding/after-dark-100.png)
 - **작업 공간 검토** [Windows 갤러리](https://github.com/rodetoast/creative-group-launcher/blob/89b3b28f5c20f0834a97aa2781156da310bb8c91/docs/ui-reviews/workspace-refinement-20261125/README.md) · [실행 중 도구 상세 PNG](https://raw.githubusercontent.com/rodetoast/creative-group-launcher/89b3b28f5c20f0834a97aa2781156da310bb8c91/docs/ui-reviews/workspace-refinement-20261125/running-detail.png). 도구 상태는 합성 자료입니다.
 - **작업 공간 후속 검토** [Windows 갤러리](https://github.com/rodetoast/creative-group-launcher/blob/72d7926325b82cd82612e29714371a4b2514e38b/docs/ui-reviews/workspace-followup-20261125/README.md) · [바로가기 패널 대표 PNG](https://raw.githubusercontent.com/rodetoast/creative-group-launcher/72d7926325b82cd82612e29714371a4b2514e38b/docs/ui-reviews/workspace-followup-20261125/shortcut-actions.png). 실제 Qt 화면에서 합성 도구 상태를 사용했습니다.
@@ -15,6 +15,6 @@
 
 ### PS2ASE 0.3.7 후보 인계 (2026-12-01)
 
-제품 독립 검증이 끝난 `ps2ase` RC3를 [격리 설치·전환·실패 복구 시험](https://github.com/rodetoast/PS2ASE/blob/60a57b52d99299f3d4a2da2039a3941e125acbd5/docs/RELEASE_0.3.7_HANDOFF.md#launcher-acceptance-036-to-037) 대상으로 인계했습니다. 기존 0.3.6 업그레이드와 신규 설치를 확인하고, 동일 앱 항목의 새 표시명은 Photoshop ↔ Aseprite로 시험합니다. Rod16·Toast9, 다른 도구와 직원 배포는 유지합니다. 런처 시험은 미실행이며 운영 승인에 해당하지 않습니다.
+당시 별도 검증으로 인계한 PS2ASE RC3는 격리 설치·전환·복구를 통과했고 Rod17에 공개됐습니다. 현행 Rod18에도 같은 ZIP을 사용합니다. 위 [PS2ASE 배포 기록](ps2ase.md)을 참고합니다.
 
 [상세 개발 현황](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/creative-group-launcher) · [프로젝트 목록](../docs/PROJECTS.md)

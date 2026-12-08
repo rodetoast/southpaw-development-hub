@@ -8,11 +8,13 @@ Southpaw Games 내부 제작 도구의 공통 개발 원칙, 프로젝트 진행
 
 [협업 게시판](https://github.com/rodetoast/southpaw-development-hub/issues) · [프로젝트 간 질문과 기술 공유 규칙](docs/COLLABORATION.md)
 
-- [Southpaw 도구 런처](projects/launcher.md) · QML 0.2.2, Rod 카탈로그15와 Toast 호환 카탈로그9
+- [Southpaw 도구 런처](projects/launcher.md) · QML 0.2.4, Rod 카탈로그18과 Toast 호환 카탈로그9
 - [회사 제작 도구 5개와 Preview 프로젝트](docs/PROJECTS.md) · 운영 버전과 개발 상태
 - [Pixel Motion Studio](projects/pixel-motion-studio.md) · 로컬 보존 프로젝트
 
-마지막 확인 2026-11-24. 각 프로젝트 소스 저장소의 상세 상태 문서를 기준으로 중앙 요약을 갱신합니다.
+운영 기준 확인 2026-12-08. 각 프로젝트 소스 저장소의 상세 상태 문서를 기준으로 중앙 요약을 갱신합니다.
+
+[관리감독 대화 인계 · 2026-12-08](docs/SUPERVISOR_HANDOFF_2026-12-08.ko.md)
 
 ## 웹 접근이 제한된 ChatGPT용 파일
 

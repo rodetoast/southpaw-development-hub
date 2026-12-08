@@ -4,7 +4,7 @@
 
 - **공통 UI/UX 참고 (2026-12-01)** 런처에서 이어진 PS2ASE의 0.3.7 디자인과 사용성 개선을 [공통 가이드](../docs/TOOL_UI_DESIGN_GUIDE.md)로 정리했습니다. 첫 적용 대상은 (3) Aseprite TagMaster이며 제품별 설계와 구현은 별도 진행합니다.
 - **구현 범위** 로컬 파일을 통한 레이어 전송과 프레임·정렬 지원
-- **운영 버전** [0.3.7 / Rod Latest17](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017) · `ps2ase` · 원본 `0.3.7-rc3-ac0d5d9`. Toast9 내 기존 버전은 0.3.6이며 Bridge는 Rod17을 조회합니다.
+- **운영 버전** [0.3.7 / Rod Latest18](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018) · `ps2ase` · 원본 `0.3.7-rc3-ac0d5d9`. 최초 공개는 Rod17입니다. Toast9에는 기존 0.3.6과 Rod 전환 Bridge가 남아 있습니다.
 - **RC3 런처 검증 (2026-12-01)** [운영 공개 검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md#rod17-운영-배포-2026-12-01) · [격리 Windows 설치·갱신·복구](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md). 기존 링크 보존 및 명시적 재생성 시 추가 링크 제약을 확인했습니다. 직원 PC 적용과 게시 후 호스트 실동작은 미검증입니다.
 - **0.3.7 RC3 배포 전 검증 (2026-12-01)** [독립 Windows 통과](https://github.com/rodetoast/southpaw-development-hub/issues/3#issuecomment-7300983306). 검증한 RC3 ZIP을 Rod17에 그대로 게시했습니다.
 - **0.3.7 RC2 독립 Windows 시험 (2026-12-01)** [RC2 테스트 전용 Pre-release](https://github.com/rodetoast/PS2ASE/releases/tag/v0.3.7-rc2-eadff73). [이슈 #3](https://github.com/rodetoast/southpaw-development-hub/issues/3#issuecomment-7300482217)의 실제 패키지 설치·갱신·Trust/자동 F5·클립보드 검증을 재사용했습니다. 남은 안내 문구 문제는 RC3에 반영했습니다.
