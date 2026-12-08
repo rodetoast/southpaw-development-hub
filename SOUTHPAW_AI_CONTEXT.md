@@ -4,25 +4,25 @@
 
 - 생성일 2026-12-08 (한국 시간)
 - [중앙 개발 허브](https://github.com/rodetoast/southpaw-development-hub)
-- [허브 문서 기준 커밋](https://github.com/rodetoast/southpaw-development-hub/commit/274265f845084f5372669c1c0d3674e95001343a) 274265f845084f5372669c1c0d3674e95001343a
+- [허브 문서 기준 커밋](https://github.com/rodetoast/southpaw-development-hub/commit/b8d817e96067b8a461565c2be0b2bab5491a345c) b8d817e96067b8a461565c2be0b2bab5491a345c
 
 웹 접근이 제한된 ChatGPT 프로젝트에 올리는 참조 파일입니다. 공개 원본을 읽을 수 있으면 원본을 우선합니다. 아래 운영 버전·검증 상태는 인용한 문서의 확인일 기준입니다.
 
 ## 새 개발 작업 시작
 
-1. [공통 개발 지침](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DEVELOPMENT_RULES.md)을 읽습니다. [공통 진단 및 자동화 검증 기준](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DIAGNOSTICS_GUIDE.md)도 확인해 Windows Use 없이 가능한 상태 확인과 검증 경로를 우선 활용합니다. 패키징·배포 작업에서는 [배포 절차](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/RELEASE_GUIDE.md)도 읽습니다.
+1. [공통 개발 지침](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DEVELOPMENT_RULES.md)을 읽습니다. [공통 진단 및 자동화 검증 기준](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DIAGNOSTICS_GUIDE.md)도 확인해 Windows Use 없이 가능한 상태 확인과 검증 경로를 우선 활용합니다. 패키징·배포 작업에서는 [배포 절차](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/RELEASE_GUIDE.md)도 읽습니다.
 
-UI/UX·디자인 작업에서는 [Southpaw Design System 자료실](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/design-system/README.md), 구성 요소 예시 및 관련 실제 구현 화면을 먼저 확인합니다. 회사 제품의 공통 테마를 유지하며 개인용 시그니처 색상을 혼용하지 않습니다.
+UI/UX·디자인 작업에서는 [Southpaw Design System 자료실](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/design-system/README.md), 구성 요소 예시 및 관련 실제 구현 화면을 먼저 확인합니다. 회사 제품의 공통 테마를 유지하며 개인용 시그니처 색상을 혼용하지 않습니다.
 
-2. [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/PROJECTS.md)에서 해당 프로그램의 상태 문서와 개발 브랜치를 엽니다. 저장소의 AGENTS.md, Git 상태, HEAD, 원격 주소와 관련 설계·검증 기록을 확인합니다.
-3. 영향이 큰 과제는 [환경 선택과 역할](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DEVELOPMENT_RULES.md#환경-선택과-역할)에 따라 ChatGPT가 접근 가능한 실제 소스를 먼저 분석하고 기술 설계와 검증 범위를 구체화합니다. 명확한 구현은 Codex의 자율성을 활용합니다. Codex 지시에는 목표, 보존할 기능과 데이터, 변경 관련 검증, 배포 승인 경계, 완료 시 갱신할 문서를 포함합니다.
+2. [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/PROJECTS.md)에서 해당 프로그램의 상태 문서와 개발 브랜치를 엽니다. 저장소의 AGENTS.md, Git 상태, HEAD, 원격 주소와 관련 설계·검증 기록을 확인합니다.
+3. 영향이 큰 과제는 [환경 선택과 역할](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DEVELOPMENT_RULES.md#환경-선택과-역할)에 따라 ChatGPT가 접근 가능한 실제 소스를 먼저 분석하고 기술 설계와 검증 범위를 구체화합니다. 명확한 구현은 Codex의 자율성을 활용합니다. Codex 지시에는 목표, 보존할 기능과 데이터, 변경 관련 검증, 배포 승인 경계, 완료 시 갱신할 문서를 포함합니다.
 4. 결과를 실제 커밋, 시험 증거, 운영 아티팩트와 비교합니다. 상태 문서가 다르면 확인한 코드·Git·서명 배포 근거에 맞게 문서를 바로잡습니다. 확인된 사실, 기존 보고서와 미검증 상태를 구분합니다.
 
-프로그램 지칭은 [개발 관리 번호](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/PROJECTS.md#개발-관리-번호)를 따릅니다. 사용자가 번호로 지칭하면 GPT는 답변 및 Codex 지시에 해당 번호와 프로그램 명칭을 함께 표시합니다. Southpaw Tools Launcher는 번호 없이 런처 개발 및 종합 관리감독을 담당합니다.
+프로그램 지칭은 [개발 관리 번호](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/PROJECTS.md#개발-관리-번호)를 따릅니다. 사용자가 번호로 지칭하면 GPT는 답변 및 Codex 지시에 해당 번호와 프로그램 명칭을 함께 표시합니다. Southpaw Tools Launcher는 번호 없이 런처 개발 및 종합 관리감독을 담당합니다.
 
-검증 목적과 실제 실행 환경을 먼저 판단하고 [개발 환경과 독립 검증](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DEVELOPMENT_RULES.md#개발-환경과-독립-검증)에 따라 개발 PC 또는 별도 테스트 PC를 선택합니다. 테스트 PC 이용과 빌드는 필수 단계가 아니며, 필요한 호스트·라이선스·권한과 데이터 보호 조건을 확인합니다.
+검증 목적과 실제 실행 환경을 먼저 판단하고 [개발 환경과 독립 검증](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DEVELOPMENT_RULES.md#개발-환경과-독립-검증)에 따라 개발 PC 또는 별도 테스트 PC를 선택합니다. 테스트 PC 이용과 빌드는 필수 단계가 아니며, 필요한 호스트·라이선스·권한과 데이터 보호 조건을 확인합니다.
 
-작업을 시작할 때 [프로젝트 간 협업 규칙](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/COLLABORATION.md)의 프로젝트 라벨에서 현재 프로젝트의 열린 안건만 확인합니다.
+작업을 시작할 때 [프로젝트 간 협업 규칙](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/COLLABORATION.md)의 프로젝트 라벨에서 현재 프로젝트의 열린 안건만 확인합니다.
 
 ### 개발 허브와 시각 자료 열기
 
@@ -32,9 +32,9 @@ UI/UX·디자인 작업에서는 [Southpaw Design System 자료실](https://gith
 
 AGENTS.md는 읽기 절차의 진입점입니다. 링크를 적는 것만으로 원격 문서가 자동 로드되지는 않습니다. 접근이 실패하면 읽지 못한 범위를 남기고 접근 가능한 지침으로 진행합니다. 웹 ChatGPT의 기획·UX·개발 결과 검토에는 이 페이지를 공통 시작 링크로 사용합니다. 최신 원문을 읽을 수 없는 경우 [통합 참조 파일](https://github.com/rodetoast/southpaw-development-hub/blob/main/SOUTHPAW_AI_CONTEXT.md)을 사용하고 기준 커밋과 확인일을 확인합니다. 실제 코드 및 최신 Codex 검증 결과를 스냅샷보다 우선합니다. GitHub에 변경을 올리려면 별도의 적절한 쓰기 권한과 작업 승인이 필요합니다.
 
-UI나 시각적 기능 검토는 [시각 자료 공유 규칙](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DEVELOPMENT_RULES.md#디자인-시안과-구현-검토-자료)을 따릅니다. GitHub 갤러리와 커밋 고정 원본을 실제로 열람할 수 있으면 직접 참조하고, 이미지 픽셀을 확인한 평가와 보고서·텍스트만 읽은 판단을 구분합니다. 직접 열람이 불가능하고 실제 화면 확인이 필요한 경우에만 GPT 검토용 합본 PNG를 요청합니다. 과거 비연결 웹 수집 환경에서 GitHub 일반 주소, Raw, API, CDN, Pages 접근 실패가 반복됐으므로 같은 조건에서 불필요한 재시험이나 원인 분석을 반복하지 않습니다. 계정 연결이나 접근 환경이 달라지면 대표 자료로 접근 가능 여부를 확인할 수 있습니다. 개발 보고서로 판단 가능한 내용은 먼저 검토합니다.
+UI나 시각적 기능 검토는 [시각 자료 공유 규칙](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DEVELOPMENT_RULES.md#디자인-시안과-구현-검토-자료)을 따릅니다. GitHub 갤러리와 커밋 고정 원본을 실제로 열람할 수 있으면 직접 참조하고, 이미지 픽셀을 확인한 평가와 보고서·텍스트만 읽은 판단을 구분합니다. 직접 열람이 불가능하고 실제 화면 확인이 필요한 경우에만 GPT 검토용 합본 PNG를 요청합니다. 과거 비연결 웹 수집 환경에서 GitHub 일반 주소, Raw, API, CDN, Pages 접근 실패가 반복됐으므로 같은 조건에서 불필요한 재시험이나 원인 분석을 반복하지 않습니다. 계정 연결이나 접근 환경이 달라지면 대표 자료로 접근 가능 여부를 확인할 수 있습니다. 개발 보고서로 판단 가능한 내용은 먼저 검토합니다.
 
-모든 프로그램에서 구현에 활용할 GPT 시안은 사용자 승인 및 실제 GitHub 쓰기 접근이 가능한 경우 [GPT 디자인 시안 직접 공유 규칙](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DEVELOPMENT_RULES.md#gpt-디자인-시안-직접-공유)에 따라 해당 프로그램의 디자인 참고 자료 경로에 직접 등록하고 Codex에 커밋 고정 자료를 전달하는 방식을 우선합니다. 제품 코드 및 배포 영역은 이 절차에서 변경하지 않습니다. 직접 등록할 수 없으면 전달 가능한 파일을 제공하고 Codex가 등록하는 기존 방식을 사용합니다. GitHub 연결만으로 모든 파일 형식의 업로드, 계정 간 권한 공유 또는 자동 작업 전달이 보장된다고 가정하지 않습니다.
+모든 프로그램에서 구현에 활용할 GPT 시안은 사용자 승인 및 실제 GitHub 쓰기 접근이 가능한 경우 [GPT 디자인 시안 직접 공유 규칙](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DEVELOPMENT_RULES.md#gpt-디자인-시안-직접-공유)에 따라 해당 프로그램의 디자인 참고 자료 경로에 직접 등록하고 Codex에 커밋 고정 자료를 전달하는 방식을 우선합니다. 제품 코드 및 배포 영역은 이 절차에서 변경하지 않습니다. 직접 등록할 수 없으면 전달 가능한 파일을 제공하고 Codex가 등록하는 기존 방식을 사용합니다. GitHub 연결만으로 모든 파일 형식의 업로드, 계정 간 권한 공유 또는 자동 작업 전달이 보장된다고 가정하지 않습니다.
 
 ### 완료 시 기록
 
@@ -42,7 +42,7 @@ UI나 시각적 기능 검토는 [시각 자료 공유 규칙](https://github.co
 
 ### 대화 연속성 및 인계
 
-관리감독 GPT 및 프로그램별 GPT/Codex의 대화 교체는 [대화 연속성 관리](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/SUPERVISOR_CONTINUITY.md)를 따릅니다. 관리감독의 최신 인계 링크와 다음 작업은 해당 문서에서 확인합니다.
+관리감독 GPT 및 프로그램별 GPT/Codex의 대화 교체는 [대화 연속성 관리](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/SUPERVISOR_CONTINUITY.md)를 따릅니다. 관리감독의 최신 인계 링크와 다음 작업은 해당 문서에서 확인합니다.
 
 - 의미 있는 사용자 결정·승인·거절·보류, 설계 변경, 구현/검증 완료와 미해결 문제는 기존 상태·설계·결정 문서 또는 이슈에 작업 단위로 기록합니다. 대화 한도 도달 이후에 한꺼번에 복구하지 않습니다.
 - 종합 우선순위나 승인 대기 변경 시 관리감독의 현재 인계 기준을 갱신합니다. 단계 마감 또는 대화 교체 시 필요한 경우 날짜별 인계서와 최신 링크를 갱신합니다.
@@ -73,10 +73,10 @@ UI나 시각적 기능 검토는 [시각 자료 공유 규칙](https://github.co
 
 #### 소스 실행과 Windows Use
 
-- 모든 프로그램 및 런처는 [공통 프로그램 진단 및 자동화 검증 기준](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DIAGNOSTICS_GUIDE.md)을 적용합니다. 다음 의미 있는 개발 작업에서 기존 로그와 진단 기능을 조사하고 GUI 없이 실제 내부 상태·오류·처리 결과를 파악할 수 있는 최소 기능을 보완합니다. 사용자용 상세 진단과 개발용 CLI/자동화 경로를 구분하고 로컬 로그 보호·회전 및 민감정보 제외를 적용합니다. 상시 콘솔, 원격 제어, 기존 프로그램 일괄 재빌드·배포는 요구하지 않습니다.
+- 모든 프로그램 및 런처는 [공통 프로그램 진단 및 자동화 검증 기준](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DIAGNOSTICS_GUIDE.md)을 적용합니다. 다음 의미 있는 개발 작업에서 기존 로그와 진단 기능을 조사하고 GUI 없이 실제 내부 상태·오류·처리 결과를 파악할 수 있는 최소 기능을 보완합니다. 사용자용 상세 진단과 개발용 CLI/자동화 경로를 구분하고 로컬 로그 보호·회전 및 민감정보 제외를 적용합니다. 상시 콘솔, 원격 제어, 기존 프로그램 일괄 재빌드·배포는 요구하지 않습니다.
 
 - 패키징 자체가 검증 대상이 아니라면 지정된 소스 커밋에서 직접 실행하는 방식을 우선 검토합니다. 프로젝트별 실제 기술과 실행 절차를 따르며 Python 전용 가상환경, Node/Electron 의존성, Godot 등 필요한 환경을 분리합니다. 동일한 실행 방법을 모든 프로그램에 강제하지 않습니다.
-- 기능·UI·UX·파일 처리·설정 저장·성능·DPI·호스트 연동은 소스 실행으로 유효하게 검증할 수 있는 범위에서 확인합니다. EXE·ZIP·시험 Release는 별도 PC라는 이유만으로 만들지 않습니다. 패키징과 설치·배포 경계 검증은 [배포 절차](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/RELEASE_GUIDE.md)를 따릅니다.
+- 기능·UI·UX·파일 처리·설정 저장·성능·DPI·호스트 연동은 소스 실행으로 유효하게 검증할 수 있는 범위에서 확인합니다. EXE·ZIP·시험 Release는 별도 PC라는 이유만으로 만들지 않습니다. 패키징과 설치·배포 경계 검증은 [배포 절차](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/RELEASE_GUIDE.md)를 따릅니다.
 - 개발 PC Codex는 토큰 사용량을 줄이기 위해 Windows Use를 최소화합니다. 소스 분석·구현·자동 테스트·CLI/PowerShell·로그 분석을 우선하고, 파일·해시·Git·프로세스·설정·레지스트리·의존성 확인에 GUI를 사용하지 않습니다.
 - 실제 화면 조작, 물리 입력, 외부 프로그램 GUI 및 사용성 검증이 필요하면 별도 테스트 PC에 우선 인계합니다. 테스트 PC에서 수행할 수 없는 실제 호스트 검증(예: Photoshop 연동)만 개발 PC에서 필요한 범위로 수행하고, Windows Use는 그중 코드·CLI·로그·자동화로 대체할 수 없는 조작에만 사용합니다. 어느 PC에서도 안전하게 수행할 수 없으면 미검증으로 기록합니다.
 
@@ -89,7 +89,7 @@ UI나 시각적 기능 검토는 [시각 자료 공유 규칙](https://github.co
 - 테스트 PC는 기본적으로 제품 소스 읽기·검증·원인 조사에 집중합니다. 개발 PC와 같은 개발 브랜치에 제품 변경을 동시에 반영하지 않습니다. 제품 수정이 필요하면 사용자 승인 후 별도 브랜치에서 작업하고 개발 담당자가 검토·통합합니다. 기존 미커밋 작업을 보존하며 강제 reset/clean/checkout을 하지 않습니다.
 - 별도 작업 폴더만으로 설정·설치 상태가 격리됐다고 가정하지 않습니다. 필요하면 테스트용 데이터 프로필·가상환경·Windows 시험 계정·합성 파일을 사용합니다. 기존 사용자 문서·설정·설치 프로그램·런처 상태를 보호하며 승인 없이 기존 호스트 종료, 데이터 초기화, 보안 설정 변경을 하지 않습니다.
 - 결과에는 기준 소스 커밋, 실제 시험 환경(필요한 호스트/버전과 소스 또는 빌드 실행 여부), 재현 절차, 기대/실제 결과, 통과·실패·미검증 범위, 필요한 로그·시각 자료와 개선 의견을 기록합니다. 합성/Mock 검증과 실제 호스트 검증을 구분합니다.
-- 공개 가능한 의미 있는 결과는 기존 [협업 게시판](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/COLLABORATION.md)과 시각 자료 공유 규칙을 활용합니다. 공유 중인 개발 브랜치에 증거를 동시에 push하지 말고, 기존 관련 이슈의 댓글이나 필요한 경우 프로젝트 라벨이 붙은 이슈로 인계합니다. 대표 파일을 Git에 남길 필요가 있으면 별도 검증자료 브랜치에 증거만 커밋하고 기준 소스 커밋과 고정 링크를 기록하거나 개발 담당자가 기존 자료 경로에 선별 통합합니다. 민감 자료는 공개하지 않고 기존 승인된 비공개 증거 경로 또는 로컬에 보존합니다. 모든 로그·화면의 업로드나 모든 시험의 신규 이슈 생성을 요구하지 않습니다.
+- 공개 가능한 의미 있는 결과는 기존 [협업 게시판](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/COLLABORATION.md)과 시각 자료 공유 규칙을 활용합니다. 공유 중인 개발 브랜치에 증거를 동시에 push하지 말고, 기존 관련 이슈의 댓글이나 필요한 경우 프로젝트 라벨이 붙은 이슈로 인계합니다. 대표 파일을 Git에 남길 필요가 있으면 별도 검증자료 브랜치에 증거만 커밋하고 기준 소스 커밋과 고정 링크를 기록하거나 개발 담당자가 기존 자료 경로에 선별 통합합니다. 민감 자료는 공개하지 않고 기존 승인된 비공개 증거 경로 또는 로컬에 보존합니다. 모든 로그·화면의 업로드나 모든 시험의 신규 이슈 생성을 요구하지 않습니다.
 - 작업 목적에 따라 구현 → 관련 검증 → 개발 브랜치 반영 → 필요한 독립 검증 → 결과 검토 및 보완 → 사용자 결정에 따른 배포 후보 제작 순서를 활용합니다. 작은 변경마다 전 단계를 강제하지 않으며, 소스 검증을 패키징/운영 배포 검증으로 간주하지 않습니다. 별도 Codex 세션은 자동 호출하거나 백그라운드 동기화되지 않습니다.
 
 ### 디자인 시안과 구현 검토 자료
@@ -99,7 +99,7 @@ UI나 시각적 기능 검토는 [시각 자료 공유 규칙](https://github.co
 - 자동 촬영이 가능하면 Codex가 실제 구현을 직접 촬영합니다. 이미 같은 화면 상태를 입증하는 자료를 재사용하고, 비교가 필요할 때만 변경 전후의 대표 자료를 보존합니다.
 - 갤러리 설명에 자료의 종류, 촬영하거나 검토한 버전, 구현 소스 커밋과 화면 상태를 기록합니다. 시안은 제공 출처를 기록하고 빌드 검증 근거로 사용하지 않습니다. 공개 가능한 자료만 커밋하며, 직원 정보·인증 정보·비공개 게임 자료와 사용자 경로가 화면이나 영상에 노출되지 않는지 확인합니다.
 - 완료 보고에는 GitHub 갤러리 URL과 대표 이미지 또는 동작 자료의 **커밋 고정 직접 URL**을 함께 제공합니다. 의미 있는 변경은 프로젝트 상태 문서에도 갤러리를 연결합니다.
-- 다른 프로그램에 참고가 되는 갤러리와 대표 자료는 중앙 허브의 기존 `projects/<project>.md` 요약에서 링크합니다. 중요한 시각 디자인 결정은 [결정 기록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DECISIONS.md)에 남깁니다. 중앙에는 링크를 관리하고 파일은 프로젝트 저장소에 둡니다. 통합 참조 파일을 재생성하면 결정 기록과 프로젝트 요약에 있는 대표 링크가 포함됩니다.
+- 다른 프로그램에 참고가 되는 갤러리와 대표 자료는 중앙 허브의 기존 `projects/<project>.md` 요약에서 링크합니다. 중요한 시각 디자인 결정은 [결정 기록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DECISIONS.md)에 남깁니다. 중앙에는 링크를 관리하고 파일은 프로젝트 저장소에 둡니다. 통합 참조 파일을 재생성하면 결정 기록과 프로젝트 요약에 있는 대표 링크가 포함됩니다.
 
 #### GPT 디자인 시안 직접 공유
 
@@ -119,9 +119,9 @@ UI나 시각적 기능 검토는 [시각 자료 공유 규칙](https://github.co
 
 - 의미 있는 UI 또는 시각 기능 변경을 마칠 때, 직접 열람이 불가능한 환경을 위한 대체 수단으로 이미 보관한 대표 화면에서 GPT 첨부용 합본 PNG를 Codex가 생성합니다. 직접 열람이 가능한 환경에서는 사용자에게 합본 첨부를 요구하지 않습니다. 화면마다 제목과 상태(예: 변경 전후, 테마, DPI, 실행 조건)를 적고 합본 제목에는 프로젝트와 버전 또는 커밋을 넣습니다.
 - 원본 화면을 축소하거나 잘라 맞추지 않습니다. 한 장이 너무 커지면 번호가 붙은 PNG 여러 장으로 나누고, 원본 화면 하나가 기준보다 크면 원본 해상도로 별도 페이지에 둡니다. 영상이 필요한 경우에는 갤러리의 원본 링크도 함께 제공합니다.
-- 완료 보고에 GitHub 갤러리와 커밋 고정 대표 자료 링크, 생성된 합본의 로컬 경로를 함께 남깁니다. 합본은 첨부용으로 두고 기존 GitHub 원본과 갤러리를 유지합니다. 웹 ChatGPT가 링크를 열지 못하면 [AI 시작 안내](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/AI_START_HERE.md)의 검토 순서에 따라 실제 화면 확인이 필요한 경우에만 합본을 첨부합니다.
+- 완료 보고에 GitHub 갤러리와 커밋 고정 대표 자료 링크, 생성된 합본의 로컬 경로를 함께 남깁니다. 합본은 첨부용으로 두고 기존 GitHub 원본과 갤러리를 유지합니다. 웹 ChatGPT가 링크를 열지 못하면 [AI 시작 안내](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/AI_START_HERE.md)의 검토 순서에 따라 실제 화면 확인이 필요한 경우에만 합본을 첨부합니다.
 
-허브 루트에서 Python과 Pillow 10.1 이상으로 [합본 스크립트](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/tools/make_review_sheet.py)를 실행합니다. 화면마다 `--view`에 기존 이미지 경로, 화면 제목, 상태를 순서대로 지정합니다. 아래 예시의 경로는 실제 검토 파일과 출력 위치로 바꿉니다.
+허브 루트에서 Python과 Pillow 10.1 이상으로 [합본 스크립트](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/tools/make_review_sheet.py)를 실행합니다. 화면마다 `--view`에 기존 이미지 경로, 화면 제목, 상태를 순서대로 지정합니다. 아래 예시의 경로는 실제 검토 파일과 출력 위치로 바꿉니다.
 
 ```powershell
 python tools/make_review_sheet.py --title "프로젝트 / v1.2.3" --output "C:/Dev/reviews/project-v1.2.3.png" --view "C:/Dev/reviews/before.png" "작업 화면" "변경 전 · 다크 · 100%" --view "C:/Dev/reviews/after.png" "작업 화면" "변경 후 · 다크 · 100%"
@@ -153,13 +153,13 @@ git -c "$key.helper=" -c "$key.helper=!gh auth git-credential" -c "$key.username
 2. 선택된 인증의 저장소 쓰기 권한, 토큰 권한 범위, 브랜치 보호 및 Ruleset을 확인합니다. 자격 증명과 토큰을 화면이나 로그에 출력하지 않습니다. 확인할 수 없는 권한은 미확인으로 남깁니다.
 3. 쓰기가 막히면 검토한 문서 커밋과 패치를 안전한 로컬 위치에 보존합니다. 최신 원격 기준, 로컬 커밋, 충돌과 미반영 범위를 인계합니다. 원격에서 문서를 확인한 뒤에만 동기화 완료로 기록합니다.
 
-[시작 안내](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/AI_START_HERE.md) · [배포 절차](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/RELEASE_GUIDE.md)
+[시작 안내](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/AI_START_HERE.md) · [배포 절차](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/RELEASE_GUIDE.md)
 
 ## 배포 후보와 운영 Release
 
 ### 빌드가 필요한 시점
 
-개발 중 기능·UI·호스트 연동은 [개발 환경과 독립 검증](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DEVELOPMENT_RULES.md#개발-환경과-독립-검증)에 따라 가능한 범위에서 소스 실행을 우선 검토합니다. 별도 PC에서 검증한다는 이유만으로 EXE·ZIP·시험 Release를 만들지 않습니다.
+개발 중 기능·UI·호스트 연동은 [개발 환경과 독립 검증](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DEVELOPMENT_RULES.md#개발-환경과-독립-검증)에 따라 가능한 범위에서 소스 실행을 우선 검토합니다. 별도 PC에서 검증한다는 이유만으로 EXE·ZIP·시험 Release를 만들지 않습니다.
 
 패키징에 따른 동작 차이, 내장 폰트·이미지·아이콘·라이브러리 등 리소스, EXE 메타데이터·Windows Shell, 설치·바로가기, 런처 다운로드·설치·업데이트·복구 또는 최종 배포 후보 검증이 필요한 경우에만 적합한 빌드/패키징을 수행합니다. 실제 패키지 검증이 필요할 때는 그 시험을 소스 실행으로 대체하지 않습니다. 테스트 PC의 호스트·라이선스·권한·기존 설치 및 데이터 격리 조건을 확인하고, 불가능한 항목은 적합한 다른 환경으로 넘기거나 미검증으로 기록합니다.
 
@@ -167,11 +167,11 @@ git -c "$key.helper=" -c "$key.helper=!gh auth git-credential" -c "$key.username
 
 ### 개별 프로그램 담당
 
-[사용자용 업데이트 내역 공통 규칙](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/RELEASE_NOTES_GUIDE.md)에 따라 릴리스 노트와 변경된 제품 아이콘의 고정 경로를 인계합니다. 개발·관련 검증·패키징·인계는 승인 범위에서 통합 진행하며 별도 중간 승인을 강제하지 않습니다. 설치 계약이 동일하면 기존 복구 검증을 재사용합니다.
+[사용자용 업데이트 내역 공통 규칙](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/RELEASE_NOTES_GUIDE.md)에 따라 릴리스 노트와 변경된 제품 아이콘의 고정 경로를 인계합니다. 개발·관련 검증·패키징·인계는 승인 범위에서 통합 진행하며 별도 중간 승인을 강제하지 않습니다. 설치 계약이 동일하면 기존 복구 검증을 재사용합니다.
 
 1. 각 프로젝트의 빌드 절차를 따릅니다. 소스 커밋, 표시 버전, app_id, 변경 내용과 검증·미검증 상태를 기록합니다.
 2. 운영 ZIP 이름은 `app_id--release_id.zip`입니다. 승인된 onefile 또는 onedir 구조에서 내부 EXE, 작업 디렉터리 상대 경로, 필수·보존 경로를 확인합니다. 후보 ZIP, ZIP 크기, ZIP 및 EXE SHA-256과 릴리스 노트를 함께 전달합니다.
-3. 변경 위험과 기존 검증 결과를 기준으로 후보의 실제 EXE 실행 및 필요한 데이터/설치 검증을 적합한 PC에서 수행합니다. 별도 테스트 PC는 독립 검증이 유용하고 환경이 적합할 때 활용하며 동일 시험을 반복하지 않습니다. [공통 개발 지침](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DEVELOPMENT_RULES.md#테스트-pc-인계와-기록)을 따릅니다.
+3. 변경 위험과 기존 검증 결과를 기준으로 후보의 실제 EXE 실행 및 필요한 데이터/설치 검증을 적합한 PC에서 수행합니다. 별도 테스트 PC는 독립 검증이 유용하고 환경이 적합할 때 활용하며 동일 시험을 반복하지 않습니다. [공통 개발 지침](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DEVELOPMENT_RULES.md#테스트-pc-인계와-기록)을 따릅니다.
 4. 테스트 PC가 GitHub에서 확인할 수 있도록 소스 커밋, 후보 ID, ZIP/EXE 해시, 공개 가능한 합성 파일·호환성 예시, 절차·기대 결과·보호 조건, 검증과 미검증을 커밋 고정 링크로 남깁니다. 후보 바이너리는 승인된 별도 인증 제한 경로(예: 시험 저장소의 접근 제한 Draft)로 전달하고 다시 내려받아 해시를 확인합니다. 접근 권한이 확인되지 않으면 게시 범위를 넓히지 않습니다.
 5. 프로젝트 상태를 갱신해 테스트 PC와 런처 담당자에게 인계합니다. 개발 브랜치 push, 후보 운송, 독립 검증, 운영 서명/카탈로그/직원 게시는 서로 다른 상태입니다.
 
@@ -182,13 +182,13 @@ git -c "$key.helper=" -c "$key.helper=!gh auth git-credential" -c "$key.username
 3. 정확한 채널·태그·자산의 사용자 승인 후 Draft 자산을 재다운로드해 크기·SHA-256·서명을 확인합니다. 승인 범위에서 정식 게시하고 공개 HTTPS 및 Latest와 필요한 업데이트 호환성을 검증합니다. 동일 순번의 자산을 다른 바이트로 덮어쓰지 않습니다.
 4. 로컬 후보, 서명 후보, 실제 공개, Latest 확인 결과를 구분해 프로젝트와 허브에 기록합니다.
 
-신규 직원 Setup은 별도 산출물입니다. 기존 직원은 현재 바로가기와 업데이트 버튼을 계속 사용합니다. [현재 배포 채널](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/PROJECTS.md)
+신규 직원 Setup은 별도 산출물입니다. 기존 직원은 현재 바로가기와 업데이트 버튼을 계속 사용합니다. [현재 배포 채널](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/PROJECTS.md)
 
 ## 프로젝트 목록
 
 운영 기준 확인일 2026-12-08. [Rod 카탈로그18](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018)과 [Toast 호환 카탈로그9](https://github.com/toast-source/creative-group-releases/releases/tag/production-catalog-000009)의 현재 Latest·보존 자산 해시·서명을 대조했습니다. 각 프로젝트의 검증 범위는 연결된 기록을 참고합니다.
 
-공통 시각·사용성 참고 [Southpaw Design System](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/design-system/README.md) · [기존 도구 UI 가이드](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/TOOL_UI_DESIGN_GUIDE.md).
+공통 시각·사용성 참고 [Southpaw Design System](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/design-system/README.md) · [기존 도구 UI 가이드](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/TOOL_UI_DESIGN_GUIDE.md).
 
 ### 개발 관리 번호
 
@@ -196,14 +196,14 @@ git -c "$key.helper=" -c "$key.helper=!gh auth git-credential" -c "$key.username
 
 | 관리 번호 | 관리용 프로그램 명칭 | 프로젝트 요약 |
 | --- | --- | --- |
-| 없음 | Southpaw Tools Launcher (런처 개발 및 종합 관리감독) | [런처](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/launcher.md) |
-| 1 | Photoshop ↔ Aseprite | [PS2ASE](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/ps2ase.md) |
-| 2 | Pivot Fixer | [Pivot Fixer](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/pivot-fixer.md) |
-| 3 | Aseprite Tag Tools (이전 TagMaster) | [Tag Tools](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/tag-master.md) |
-| 4 | Ase Viewer | [Ase Viewer](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/ase-viewer.md) |
-| 5 | TileNamer | [TileNamer](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/tilenamer.md) |
-| 6 | Pixel Effect Maker | [Pixel Effect Maker](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/pixel-effect-maker.md) |
-| 7 | Pixel Motion Studio | [Pixel Motion Studio](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/pixel-motion-studio.md) |
+| 없음 | Southpaw Tools Launcher (런처 개발 및 종합 관리감독) | [런처](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/launcher.md) |
+| 1 | Photoshop ↔ Aseprite | [PS2ASE](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/ps2ase.md) |
+| 2 | Pivot Fixer | [Pivot Fixer](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/pivot-fixer.md) |
+| 3 | Aseprite Tag Tools (이전 TagMaster) | [Tag Tools](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/tag-master.md) |
+| 4 | Ase Viewer | [Ase Viewer](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/ase-viewer.md) |
+| 5 | TileNamer | [TileNamer](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/tilenamer.md) |
+| 6 | Pixel Effect Maker | [Pixel Effect Maker](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/pixel-effect-maker.md) |
+| 7 | Pixel Motion Studio | [Pixel Motion Studio](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/pixel-motion-studio.md) |
 
 - 사용자는 번호만으로 프로그램을 지칭할 수 있습니다. GPT는 대상 프로그램을 언급하거나 Codex 지시를 작성할 때 번호와 위 관리용 프로그램 명칭을 함께 표기합니다(예: (1) Photoshop ↔ Aseprite). 런처는 번호 없이 이름으로 지칭합니다.
 - 번호는 개발 관리용 별칭이며 런처 app_id, 저장소 이름, 실행 파일, 실제 제품 표시명, 배포 설정에 영향을 주지 않습니다. 번호를 임의로 재배정하지 않습니다.
@@ -212,17 +212,17 @@ git -c "$key.helper=" -c "$key.helper=!gh auth git-credential" -c "$key.username
 
 | 프로그램 | 런처 app_id | 운영 버전 | 개발 상태 | 상세 |
 | --- | --- | --- | --- | --- |
-| [Southpaw 도구 런처](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/launcher.md) | `creative-group-launcher` | 0.2.4 | Rod18 / Bootstrap v4. [#5](https://github.com/rodetoast/southpaw-development-hub/issues/5)·[#6](https://github.com/rodetoast/southpaw-development-hub/issues/6)은 다음 개발 주기. | [운영 Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018) |
-| [TileNamer](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/tilenamer.md) | `tilenamer` | 0.1.6 RC3 | RC3 운영. 배포 기록에서 실행에 필요한 내장 규칙 데이터를 포함합니다. | [상세](https://github.com/rodetoast/TileNamer/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
-| [ase_viewer](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/ase-viewer.md) | `ase-viewer` | 0.5.8.4 | 0.5.8.5 개발 소스에 Viewport Quick Inspector를 추가했습니다. 운영은 0.5.8.4입니다. | [상세](https://github.com/rodetoast/toastie/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
-| [Aseprite Tag Tools](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/tag-master.md) | `tag-master` | 0.5.0 | 검증된 RC4 원본을 Rod18에 정식 공개했습니다. 기존 식별자와 사용자 데이터 계약 유지. | [Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018) · [독립 검증](https://github.com/rodetoast/southpaw-development-hub/issues/4#issuecomment-7403819988) |
-| [Photoshop ↔ Aseprite](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/ps2ase.md) | `ps2ase` | 0.3.7 | 기존 검증 RC3가 Rod17에 정식 공개됐습니다. 기존 바로가기 보존. | [Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017) · [검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md#rod17-운영-배포-2026-12-01) |
-| [Pivot Fixer](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/pivot-fixer.md) | `pivot-fixer` | 0.3.3 | UX05 구현 및 관련 Qt 시험 8개. 실제 네이티브 UI와 독립 배포 검증은 후속 범위. | [개발 상태](https://github.com/rodetoast/Pivot-Fixer/blob/codex/pivot-fixer-engine/docs/PROJECT_STATUS.md) · [UX05 화면](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/ux-finishing-05/README.md) |
-| [Pixel Effect Maker](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/pixel-effect-maker.md) | 미확정 | 등록 없음 | 소스 0.0.25 Early Preview입니다. 운영 카탈로그 및 독립 Latest Release는 확인되지 않았습니다. | [상세](https://github.com/rodetoast/Pixel_Effect_Maker/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
+| [Southpaw 도구 런처](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/launcher.md) | `creative-group-launcher` | 0.2.4 | Rod18 / Bootstrap v4. [#5](https://github.com/rodetoast/southpaw-development-hub/issues/5)·[#6](https://github.com/rodetoast/southpaw-development-hub/issues/6)은 다음 개발 주기. | [운영 Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018) |
+| [TileNamer](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/tilenamer.md) | `tilenamer` | 0.1.6 RC3 | RC3 운영. 배포 기록에서 실행에 필요한 내장 규칙 데이터를 포함합니다. | [상세](https://github.com/rodetoast/TileNamer/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
+| [ase_viewer](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/ase-viewer.md) | `ase-viewer` | 0.5.8.4 | 0.5.8.5 개발 소스에 Viewport Quick Inspector를 추가했습니다. 운영은 0.5.8.4입니다. | [상세](https://github.com/rodetoast/toastie/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
+| [Aseprite Tag Tools](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/tag-master.md) | `tag-master` | 0.5.0 | 검증된 RC4 원본을 Rod18에 정식 공개했습니다. 기존 식별자와 사용자 데이터 계약 유지. | [Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018) · [독립 검증](https://github.com/rodetoast/southpaw-development-hub/issues/4#issuecomment-7403819988) |
+| [Photoshop ↔ Aseprite](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/ps2ase.md) | `ps2ase` | 0.3.7 | 기존 검증 RC3가 Rod17에 정식 공개됐습니다. 기존 바로가기 보존. | [Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017) · [검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md#rod17-운영-배포-2026-12-01) |
+| [Pivot Fixer](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/pivot-fixer.md) | `pivot-fixer` | 0.3.3 | UX05 검수 후 설정·옵션, 오류 안내와 저장본 재읽기 증거 보완. 관련 Qt 시험 4개. | [개발 상태](https://github.com/rodetoast/Pivot-Fixer/blob/codex/pivot-fixer-engine/docs/PROJECT_STATUS.md) · [UX05 최종 화면](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/ux-finishing-05/README.md#stl-v2-검수-후-최종-보완) |
+| [Pixel Effect Maker](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/pixel-effect-maker.md) | 미확정 | 등록 없음 | 소스 0.0.25 Early Preview입니다. 운영 카탈로그 및 독립 Latest Release는 확인되지 않았습니다. | [상세](https://github.com/rodetoast/Pixel_Effect_Maker/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 
 ### 로컬 프로젝트 및 지원 저장소
 
-- [Pixel Motion Studio](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/pixel-motion-studio.md) · 로컬 보존
+- [Pixel Motion Studio](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/pixel-motion-studio.md) · 로컬 보존
 - [Rod 운영](https://github.com/rodetoast/creative-group-releases) · [Toast 호환](https://github.com/toast-source/creative-group-releases) · [시험 배포](https://github.com/rodetoast/creative-group-trial-releases)
 - 시험 증거는 별도 저장소와 기존 접근 정책으로 관리합니다.
 
@@ -235,11 +235,11 @@ git -c "$key.helper=" -c "$key.helper=!gh auth git-credential" -c "$key.username
 | 운영 기준은 실제 서명 카탈로그 | 개발 소스와 서명 후보를 실제 직원 배포와 구분합니다. Rod와 Toast는 각자의 신뢰 바인딩과 순번을 유지합니다. |
 | 기존 직원 업데이트 버튼 유지 | 기존 Toast 설치는 호환 Bridge, Rod 설치는 관리형 Rod 업데이트를 사용합니다. Toast 채널을 유지해 과거 설치도 업데이트에 접근할 수 있게 합니다. |
 | QML 화면과 기존 엔진 재사용 | QML은 표현 계층이며 기존 Python 설치·검증과 Bootstrap 실행·복구 계약을 유지합니다. |
-| 도구별 UI 프레임워크를 유지하며 런처 시각 토큰 적용 | [PS2ASE 적용 예](https://github.com/rodetoast/PS2ASE/blob/582f185e79ec2a10dee2253bf2cd380960f3bce9/docs/ui-reviews/launcher-system/README.md): 런처 글꼴과 다크 색상을 공유하되, 작업 도구에는 더 조밀한 간격을 적용하고 기존 Widgets와 입력·전송 계약을 유지합니다. 동작 설명 그림은 시안이 아니라 구현을 기준으로 합니다. [공통 도구 UI/UX 설계 가이드](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/TOOL_UI_DESIGN_GUIDE.md)와 각 도구별 인계 자료를 활용합니다. |
+| 도구별 UI 프레임워크를 유지하며 런처 시각 토큰 적용 | [PS2ASE 적용 예](https://github.com/rodetoast/PS2ASE/blob/582f185e79ec2a10dee2253bf2cd380960f3bce9/docs/ui-reviews/launcher-system/README.md): 런처 글꼴과 다크 색상을 공유하되, 작업 도구에는 더 조밀한 간격을 적용하고 기존 Widgets와 입력·전송 계약을 유지합니다. 동작 설명 그림은 시안이 아니라 구현을 기준으로 합니다. [공통 도구 UI/UX 설계 가이드](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/TOOL_UI_DESIGN_GUIDE.md)와 각 도구별 인계 자료를 활용합니다. |
 
-[런처 현황](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/launcher.md)
+[런처 현황](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/launcher.md)
 
-2026-12-01 적용 기록: [(3) TagMaster](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/tag-master.md)에 공통 시각 토큰을 PyQt6로 적용했다.
+2026-12-01 적용 기록: [(3) TagMaster](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/tag-master.md)에 공통 시각 토큰을 PyQt6로 적용했다.
 설정·사전의 기존 저장 계약과 10MB 분할 엔진을 보존하고 신규 오타 규칙은 기존 설정 파일의
 추가 키로 관리한다. [실제 Qt 구현 갤러리](https://github.com/rodetoast/toasty/blob/418c9334d10b313a062cd1ac9dfee0fbc1f1fdfb/docs/ui-reviews/southpaw-refresh/README.md).
 프레임 막대를 용량 예측으로 표시하지 않고, 경로 존재와 호스트 실행 확인을 구분한다.
@@ -282,7 +282,7 @@ app_id/설정·사전/운영 계약은 유지했다. [구현·검증·미검증]
 - 다른 프로젝트의 확인이 필요하면 [협업 이슈 작성](https://github.com/rodetoast/southpaw-development-hub/issues/new/choose)에서 관련 프로젝트와 확인할 질문, 이미 시도한 방법, 근거 링크, 막힌 작업을 적습니다. 요청한 쪽과 확인이 필요한 쪽의 프로젝트 라벨을 모두 붙입니다.
 - 기술 확인은 `question` 또는 `cross-project`, 재사용 가능한 사례는 `tech-share`를 사용합니다. 사용자가 제품 방향이나 우선순위를 결정해야 하면 `needs-decision`을 붙이고 선택지와 영향을 적습니다. 실제로 진행할 수 없는 항목에만 `blocked`를 추가합니다.
 - 질문을 올린 후 진행 가능한 작업은 계속합니다. 답변을 기다리며 반복 조회하지 않습니다. 실제로 막힌 부분만 이슈 링크와 함께 보고합니다.
-- 해결되면 답변과 검증 근거를 남기고 이슈를 닫습니다. 공통으로 재사용할 기술은 필요한 범위에서 [공통 개발 지침](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DEVELOPMENT_RULES.md), 설계 결정은 [결정 기록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DECISIONS.md)에 연결합니다.
+- 해결되면 답변과 검증 근거를 남기고 이슈를 닫습니다. 공통으로 재사용할 기술은 필요한 범위에서 [공통 개발 지침](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DEVELOPMENT_RULES.md), 설계 결정은 [결정 기록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DECISIONS.md)에 연결합니다.
 
 ### 프로젝트 라벨
 
@@ -305,13 +305,13 @@ app_id/설정·사전/운영 계약은 유지했다. [구현·검증·미검증]
 
 - 게시판은 공개입니다. 자격증명, 개인정보, 비공개 게임 리소스는 기록하지 않습니다. 로그와 화면은 공개 가능한 부분만 공유합니다.
 - 웹 ChatGPT는 실제 GitHub 접근·쓰기 권한이 있는 환경에서 관련 공개 질문과 답변을 직접 읽고 승인 범위 내 게시·답변을 할 수 있습니다. 접근할 수 없는 환경에서는 사용자가 필요한 내용을 Codex에 전달합니다. 계정 연결을 일률적으로 요구하지 않으며 이슈 등록이 다른 Codex 세션을 호출하지 않습니다.
-- 별도 테스트 PC의 의미 있는 검증 결과는 [개발 환경과 독립 검증](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DEVELOPMENT_RULES.md#개발-환경과-독립-검증)에 따라 기존 관련 이슈를 우선 활용하고, 기준 소스 커밋과 검증 범위 및 공개 가능한 증거 링크로 인계합니다. 모든 시험마다 이슈를 생성하지 않습니다.
+- 별도 테스트 PC의 의미 있는 검증 결과는 [개발 환경과 독립 검증](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DEVELOPMENT_RULES.md#개발-환경과-독립-검증)에 따라 기존 관련 이슈를 우선 활용하고, 기준 소스 커밋과 검증 범위 및 공개 가능한 증거 링크로 인계합니다. 모든 시험마다 이슈를 생성하지 않습니다.
 
 ### 통합 참조 파일에 포함할 미해결 안건
 
 2026-11-24 확인 기준, 통합 참조 파일에 포함할 미해결 안건은 없습니다.
 
-이 섹션에는 프로젝트 간 진행을 막거나 사용자 판단이 필요한 중요한 안건만 이슈 번호·링크, 현재 상태, 필요한 결정과 함께 요약합니다. 이미 해결된 항목은 제거하고 계속 적용할 결정은 [결정 기록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/DECISIONS.md)에 남깁니다. 통합 파일은 이 문서와 결정 기록의 커밋을 읽으며 이슈 본문과 댓글을 자동 수집하지 않습니다.
+이 섹션에는 프로젝트 간 진행을 막거나 사용자 판단이 필요한 중요한 안건만 이슈 번호·링크, 현재 상태, 필요한 결정과 함께 요약합니다. 이미 해결된 항목은 제거하고 계속 적용할 결정은 [결정 기록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/DECISIONS.md)에 남깁니다. 통합 파일은 이 문서와 결정 기록의 커밋을 읽으며 이슈 본문과 댓글을 자동 수집하지 않습니다.
 
 ## 프로그램별 요약과 상세 상태
 
@@ -325,7 +325,7 @@ app_id/설정·사전/운영 계약은 유지했다. [구현·검증·미검증]
 - **다음 단계** 기존 노트에 남은 0.5.8.5 빌드와 실제 Aseprite 연동을 확인합니다.
 - **확인일** 2026-11-24
 
-[상세 개발 현황](https://github.com/rodetoast/toastie/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toastie) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/PROJECTS.md)
+[상세 개발 현황](https://github.com/rodetoast/toastie/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toastie) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/PROJECTS.md)
 
 [상세 상태 최신 링크](https://github.com/rodetoast/toastie/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) · [이 파일의 원본 1e5de2b](https://github.com/rodetoast/toastie/blob/1e5de2bc58e65f60c53104af95ec38bc77aac067/docs/PROJECT_STATUS.md)
 
@@ -378,9 +378,9 @@ README의 --check 및 ase_viewer.spec에 따른 빌드 절차를 따릅니다. [
 
 ##### PS2ASE 0.3.7 후보 인계 (2026-12-01)
 
-당시 별도 검증으로 인계한 PS2ASE RC3는 격리 설치·전환·복구를 통과했고 Rod17에 공개됐습니다. 현행 Rod18에도 같은 ZIP을 사용합니다. 위 [PS2ASE 배포 기록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/projects/ps2ase.md)을 참고합니다.
+당시 별도 검증으로 인계한 PS2ASE RC3는 격리 설치·전환·복구를 통과했고 Rod17에 공개됐습니다. 현행 Rod18에도 같은 ZIP을 사용합니다. 위 [PS2ASE 배포 기록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/projects/ps2ase.md)을 참고합니다.
 
-[상세 개발 현황](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/creative-group-launcher) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/PROJECTS.md)
+[상세 개발 현황](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/creative-group-launcher) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/PROJECTS.md)
 
 [상세 상태 최신 링크](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PROJECT_STATUS.md) · [이 파일의 원본 5115507](https://github.com/rodetoast/creative-group-launcher/blob/5115507c62b70ff6328052c88bd2e04b147a964d/docs/PROJECT_STATUS.md)
 
@@ -454,34 +454,40 @@ Windows PyInstaller 관리형 GUI 빌드 및 launcher-package.json. Setup은 별
 - **구현 범위** 피벗과 캔버스 일괄 보정, Aseprite 레이어 이동 및 보정 복사본
 - **운영 버전** 0.3.3 · `pivot-fixer`
 - **개발 상태** `codex/pivot-fixer-engine`에서 UX05를 완료했습니다. 저장 결과·예정 경로, 최초 연결, 좁은 창 미리보기 집중/복원, 옵션, 보조 화면 및 파일 이력을 마감했습니다. 관련 Qt 시험 8개와 대표 실제 Aseprite CLI를 확인했습니다. 842×770에서 집중 미리보기는 폭 375 논리 px이며 복원 후 레이어/태그 7/6행을 유지합니다.
+- **STL V2 검수 후 보완** 기존 조건부 검수의 네 항목을 구현했습니다. 저장 오류와 취소·전부 제외, 설정·옵션 위계, 저장본 재읽기 및 파일 이력 화면을 Qt 시험 4개와 대표 실제 Aseprite CLI로 확인했습니다. 842×770에서 7/6행을 유지했습니다. 최종 사용자 평가는 별도입니다.
 - **다음 단계** 실제 Windows 제목 표시줄·물리 드롭·모니터 DPI 이동·네이티브 선택창은 별도 실사용 검증 범위입니다. 파일 이름 변경을 수반하는 덮어쓰기의 파일 Undo/Redo는 미지원입니다. 제품명·아이콘, 패키징과 독립 검증 및 운영 배포는 별도 범위입니다.
 - **확인일** 2026-12-08
 
-[상세 개발 현황](https://github.com/rodetoast/Pivot-Fixer/blob/codex/pivot-fixer-engine/docs/PROJECT_STATUS.md) · [UX05 구현 화면 및 검증](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/ux-finishing-05/README.md) · [승인 명세](https://github.com/rodetoast/Pivot-Fixer/blob/17dcae724837db04783ebd04bd49536e04fd28bc/docs/design-references/ux-finishing-05/README.md) · [소스 저장소](https://github.com/rodetoast/Pivot-Fixer) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/PROJECTS.md)
+[상세 개발 현황](https://github.com/rodetoast/Pivot-Fixer/blob/codex/pivot-fixer-engine/docs/PROJECT_STATUS.md) · [UX05 구현 화면 및 검증](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/ux-finishing-05/README.md) · [승인 명세](https://github.com/rodetoast/Pivot-Fixer/blob/17dcae724837db04783ebd04bd49536e04fd28bc/docs/design-references/ux-finishing-05/README.md) · [소스 저장소](https://github.com/rodetoast/Pivot-Fixer) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/PROJECTS.md)
 
-[상세 상태 최신 링크](https://github.com/rodetoast/Pivot-Fixer/blob/codex/pivot-fixer-engine/docs/PROJECT_STATUS.md) · [이 파일의 원본 2b6b54d](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/PROJECT_STATUS.md)
+[상세 상태 최신 링크](https://github.com/rodetoast/Pivot-Fixer/blob/codex/pivot-fixer-engine/docs/PROJECT_STATUS.md) · [이 파일의 원본 8695ee2](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/PROJECT_STATUS.md)
 
 #### (2) Pivot Fixer 개발 현황
 
 2026-12-07 (KST). 운영 v0.3.3 / `pivot-fixer`. 개발 브랜치 `codex/pivot-fixer-engine`. 처리 엔진 기준 [c1300de4](https://github.com/rodetoast/Pivot-Fixer/commit/c1300de4b7b04d86b28bfa70e1a937aad736b5a0). 보존 개발 브랜치와 기존 로컬 사본은 유지한다.
 
-기존 [Qt 기능 대응표](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/qt-workspace-parity/README.md)에 이어 [작업 공간 마감 및 검증](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/qt-workspace-polish/README.md)을 시행했다. 구현 `310ad9fb9d39c50a6a04e2a0ab87208bf34bbe33`. 콤보/스핀·팝업·휠, PNG 옵션 그룹, Aseprite 좁은 옵션/검사 전환을 개선했다. Qt 7개 시험 통과와 대표 캡처 4장, 기존 엔진 14개 검증 재사용. 물리 드롭·실제 모니터 간 DPI, 설치·업데이트와 운영 배포는 미실시. Tk 비교 경로와 앱 ID는 유지하고 제품명·아이콘은 미확정이다.
+기존 [Qt 기능 대응표](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/qt-workspace-parity/README.md)에 이어 [작업 공간 마감 및 검증](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/qt-workspace-polish/README.md)을 시행했다. 구현 `310ad9fb9d39c50a6a04e2a0ab87208bf34bbe33`. 콤보/스핀·팝업·휠, PNG 옵션 그룹, Aseprite 좁은 옵션/검사 전환을 개선했다. Qt 7개 시험 통과와 대표 캡처 4장, 기존 엔진 14개 검증 재사용. 물리 드롭·실제 모니터 간 DPI, 설치·업데이트와 운영 배포는 미실시. Tk 비교 경로와 앱 ID는 유지하고 제품명·아이콘은 미확정이다.
 
-[고정 옵션 최소 크기 검증](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/qt-fixed-options/README.md)을 추가했다. 구현 `8f2248b72d115fafd00f685c3698163da6c2ca9e`. 현재 옵션 페이지의 최소 크기를 스플리터와 창에 반영하고, 좁은 PNG를 두 열로 재배치했다. Qt 100% 7개 및 200% 모사 2개 통과(최소 크기 시험 중복). 실제 Windows 모니터 DPI 전환은 미검증이다.
+[고정 옵션 최소 크기 검증](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/qt-fixed-options/README.md)을 추가했다. 구현 `8f2248b72d115fafd00f685c3698163da6c2ca9e`. 현재 옵션 페이지의 최소 크기를 스플리터와 창에 반영하고, 좁은 PNG를 두 열로 재배치했다. Qt 100% 7개 및 200% 모사 2개 통과(최소 크기 시험 중복). 실제 Windows 모니터 DPI 전환은 미검증이다.
 
-[중앙 검토 후 최종 UI 마감](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/qt-final-polish/README.md) 구현 `a38c644c1201693f605cce49674db4ae426f7b5c`. 현재 파일/체크 배치 구분, 검색으로 숨긴 체크 범위, 취합 경로 및 좁은 검사기를 마감했다. 관련 Qt 고유 6개 시험 통과. 물리 드롭·Windows DPI·네이티브 저장 위치와 주요 작업 흐름은 배포 전 실사용 검증으로 남긴다.
+[중앙 검토 후 최종 UI 마감](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/qt-final-polish/README.md) 구현 `a38c644c1201693f605cce49674db4ae426f7b5c`. 현재 파일/체크 배치 구분, 검색으로 숨긴 체크 범위, 취합 경로 및 좁은 검사기를 마감했다. 관련 Qt 고유 6개 시험 통과. 물리 드롭·Windows DPI·네이티브 저장 위치와 주요 작업 흐름은 배포 전 실사용 검증으로 남긴다.
 
-[처리 엔진·진단 기록](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/modernization/02-engine-diagnostics.ko.md) · [기존 운영 기록](https://github.com/rodetoast/Pivot-Fixer/blob/53d73c473ddad728e8e21933a5a394cb7f3837b2/docs/PROJECT_STATUS.md)
+[처리 엔진·진단 기록](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/modernization/02-engine-diagnostics.ko.md) · [기존 운영 기록](https://github.com/rodetoast/Pivot-Fixer/blob/53d73c473ddad728e8e21933a5a394cb7f3837b2/docs/PROJECT_STATUS.md)
 
-[실사용 피드백 UX 2차](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/pivot-ux-02/README.md)는 사용자 승인 설계 `7eaee86bb258885a54ad8428a602966c77a98f5c`를 기준으로 미리보기/프레임, 작업 대상·저장, 분석/일괄 확인, 환경 설정과 도움말, 편집·파일 이력을 개선했다. 실제 Aseprite CLI와 합성 파일, Qt offscreen 및 200% 배율 모사 검증을 구분해 기록했다. PNG 이름 변경을 수반하는 덮어쓰기의 파일 Undo/Redo와 실제 Windows 제목 표시줄·물리 드롭·모니터 DPI는 미검증/미지원 범위를 참조한다. 운영 v0.3.3, 앱 ID, Tk 비교 경로, 기존 설정·런처 계약은 유지했다. 패키징과 운영 배포는 하지 않았다.
+[실사용 피드백 UX 2차](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/pivot-ux-02/README.md)는 사용자 승인 설계 `7eaee86bb258885a54ad8428a602966c77a98f5c`를 기준으로 미리보기/프레임, 작업 대상·저장, 분석/일괄 확인, 환경 설정과 도움말, 편집·파일 이력을 개선했다. 실제 Aseprite CLI와 합성 파일, Qt offscreen 및 200% 배율 모사 검증을 구분해 기록했다. PNG 이름 변경을 수반하는 덮어쓰기의 파일 Undo/Redo와 실제 Windows 제목 표시줄·물리 드롭·모니터 DPI는 미검증/미지원 범위를 참조한다. 운영 v0.3.3, 앱 ID, Tk 비교 경로, 기존 설정·런처 계약은 유지했다. 패키징과 운영 배포는 하지 않았다.
 
-[UX 2차 검토 후 보완](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/pivot-ux-02-followup/README.md): 시각 예시, 파일 이력 바로가기·한도 안내, 좁은 창의 파일 패널 접기와 스플리터 복원을 보강했다. 관련 시험과 이전에 없던 설정·도움말·분석·일괄 확인 화면을 등록했다. 운영 배포 상태는 그대로다.
+[UX 2차 검토 후 보완](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/pivot-ux-02-followup/README.md): 시각 예시, 파일 이력 바로가기·한도 안내, 좁은 창의 파일 패널 접기와 스플리터 복원을 보강했다. 관련 시험과 이전에 없던 설정·도움말·분석·일괄 확인 화면을 등록했다. 운영 배포 상태는 그대로다.
 
-2026-12-08: [작업 공간 균형 복원](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/workspace-balance-03/README.md). 승인된 일반/좁은 SVG와 실제 Qt 화면을 대조하고, 96프레임 합성 Aseprite 파일로 적용 범위 조작과 표 가시 행을 측정했다. 1440×900에서 9/8행, 1360×860에서 8/7행, 842×770 파일 패널 접힘에서 7/6행 확보(레이어/태그). 엔진·파일 이력·운영 배포는 변경하지 않았다.
+2026-12-08: [작업 공간 균형 복원](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/workspace-balance-03/README.md). 승인된 일반/좁은 SVG와 실제 Qt 화면을 대조하고, 96프레임 합성 Aseprite 파일로 적용 범위 조작과 표 가시 행을 측정했다. 1440×900에서 9/8행, 1360×860에서 8/7행, 842×770 파일 패널 접힘에서 7/6행 확보(레이어/태그). 엔진·파일 이력·운영 배포는 변경하지 않았다.
 
-2026-12-08: [실사용 피드백 04](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/real-use-04/README.md). 실제 프레임 시간과 제한된 블록 재생, 세 상태 전체 체크, 하단 불투명도, 공통 Aseprite 연결 카드, 이번 저장의 결과와 경로를 추가했다. 실제 호스트·Qt 모사·Mock 검증을 구분하며 기존 표 가시 행과 설정/저장 보호 계약을 유지했다. 패키징·운영 배포 없음.
+2026-12-08: [실사용 피드백 04](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/real-use-04/README.md). 실제 프레임 시간과 제한된 블록 재생, 세 상태 전체 체크, 하단 불투명도, 공통 Aseprite 연결 카드, 이번 저장의 결과와 경로를 추가했다. 실제 호스트·Qt 모사·Mock 검증을 구분하며 기존 표 가시 행과 설정/저장 보호 계약을 유지했다. 패키징·운영 배포 없음.
 
-2026-12-08: [UX05 구현·요구사항 대응·검토 화면](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/ux-finishing-05/README.md). 구현 `20798cd9050d4b1e07eb7e43f16e6082023164f2`. 저장 결과와 안전 차단, Aseprite 초기 연결, 옵션·툴팁, 미리보기 집중, 예정 출력 경로, 보조 화면과 파일 이력을 마감했다. 관련 Qt 시험 8개 및 대표 실제 Aseprite CLI를 확인했다. 842×770에서 복원 후 레이어/태그 7/6행을 유지하고, 집중 미리보기 폭은 375 논리 px다. 실제 네이티브 UI·물리 드롭·모니터 DPI 이동과 독립 배포 검증은 미확인이다. 운영 v0.3.3, `pivot-fixer`, Tk 비교 경로와 기존 저장 보호 계약을 유지한다. 제품명·아이콘, 패키징, 배포는 별도 승인 범위다.
+2026-12-08: [UX05 구현·요구사항 대응·검토 화면](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/ux-finishing-05/README.md). 구현 `20798cd9050d4b1e07eb7e43f16e6082023164f2`. 저장 결과와 안전 차단, Aseprite 초기 연결, 옵션·툴팁, 미리보기 집중, 예정 출력 경로, 보조 화면과 파일 이력을 마감했다. 관련 Qt 시험 8개 및 대표 실제 Aseprite CLI를 확인했다. 842×770에서 복원 후 레이어/태그 7/6행을 유지하고, 집중 미리보기 폭은 375 논리 px다. 실제 네이티브 UI·물리 드롭·모니터 DPI 이동과 독립 배포 검증은 미확인이다. 운영 v0.3.3, `pivot-fixer`, Tk 비교 경로와 기존 저장 보호 계약을 유지한다. 제품명·아이콘, 패키징, 배포는 별도 승인 범위다.
+
+
+2026-12-08 STL V2 검수: 기준 HEAD `837a6db3be79d8bd813123e1f625b72653d58a1e`, [실제 PNG 12장과 검증 기록](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/ux-finishing-05/README.md), [승인 명세와 보강 시안](https://github.com/rodetoast/Pivot-Fixer/blob/17dcae724837db04783ebd04bd49536e04fd28bc/docs/design-references/ux-finishing-05/README.md) 및 변경 소스를 검토했다. 기능 구현은 대체로 적절, UI 마감은 조건부. 집중/복원과 7/6행 보존, 연결 단계 및 잘림 차단은 긍정적이다. 남은 승인 범위 내 보완: (1) `show_settings`의 작업 환경 탭은 기존 두 체크박스와 큰 빈 영역으로 승인 시안의 설명·정보 위계를 충족하지 못함; 오른쪽 섹션 구획도 얇은 선과 설명을 실제 가독성에 맞춰 마감. (2) `finish_ase_results` 일반 실행 오류는 실제 error를 상세에만 넣고 본문은 일반 저장 실패로 표시; 핵심 원인과 다음 행동을 본문에 표현하고 취소/전부 제외 등 이전 성공 상태와 혼동되지 않게 정리. 안전 차단의 구분은 유지. (3) saved-result.png는 양쪽 미리보기가 비어 있고 '저장된 결과 읽는 중'이므로 저장 완료 UI와 재읽기 완료 UI를 동시에 검증하는 증거가 아님. 기존 CLI 재열기·원본 보호 시험을 부정하지 않으며 관련 캡처 조건만 실제 렌더 완료까지 기다리도록 수정. 파일 이력은 코드·기존 시험 기록 근거, 독립 실제 화면은 미제공. 기존 승인 시안 재사용, 신규 기능/엔진 변경·패키징 불필요. 변경 관련 대표 확인만 요청. STL V2는 새 프로그램 실행/시험을 수행하지 않았으며 기존 Codex 시험 결과를 재사용했다. 사용자 실제 사용 만족도, 네이티브 Windows 및 독립 배포 검증은 미확인. 제품명·아이콘, 패키징, 운영 배포는 별도 사용자 승인.
+
+2026-12-08 STL V2 검수 후 [UX05 최종 보완](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/ux-finishing-05/README.md#stl-v2-검수-후-최종-보완). 소스 `1646dd7a814689cb707c1d648417c2df9e1822a5`. 일반 저장 오류 원인과 다음 행동, 취소·전부 제외, 환경 설정과 보정 옵션 위계를 보완했다. 저장 결과 재읽기 완료와 파일 이력의 화면을 추가했다. 관련 Qt 4개와 대표 Aseprite CLI 확인, 842×770 레이어·태그 7/6행 유지. 운영 v0.3.3.
 
 ### Pixel Effect Maker
 
@@ -493,7 +499,7 @@ Windows PyInstaller 관리형 GUI 빌드 및 launcher-package.json. Setup은 별
 - **다음 단계** 런처 편입은 승인된 제품 식별자와 후보가 확정된 뒤 검토합니다.
 - **확인일** 2026-11-24
 
-[상세 개발 현황](https://github.com/rodetoast/Pixel_Effect_Maker/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/Pixel_Effect_Maker) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/PROJECTS.md)
+[상세 개발 현황](https://github.com/rodetoast/Pixel_Effect_Maker/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/Pixel_Effect_Maker) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/PROJECTS.md)
 
 [상세 상태 최신 링크](https://github.com/rodetoast/Pixel_Effect_Maker/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) · [이 파일의 원본 afcb17c](https://github.com/rodetoast/Pixel_Effect_Maker/blob/afcb17cc822a3b0584be7e93e4a0c26df7e24e8e/docs/PROJECT_STATUS.md)
 
@@ -540,13 +546,13 @@ README, build_preview.bat, Pixel_Effect_Maker.spec의 폴더형 Preview 절차�
 - **운영 배포** 확인된 운영 버전, 런처 app_id, GitHub 소스 주소가 없습니다.
 - **다음 단계** 원격 보존이 결정되면 소유자, 공개 범위와 소스를 확인해 허브를 연결합니다.
 
-[프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/PROJECTS.md)
+[프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/PROJECTS.md)
 
 ### Photoshop ↔ Aseprite
 
 아티스트가 Photoshop과 Aseprite 사이에서 레이어와 프레임을 주고받습니다.
 
-- **공통 UI/UX 참고 (2026-12-01)** 런처에서 이어진 PS2ASE의 0.3.7 디자인과 사용성 개선을 [공통 가이드](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/TOOL_UI_DESIGN_GUIDE.md)로 정리했습니다. 첫 적용 대상은 (3) Aseprite TagMaster이며 제품별 설계와 구현은 별도 진행합니다.
+- **공통 UI/UX 참고 (2026-12-01)** 런처에서 이어진 PS2ASE의 0.3.7 디자인과 사용성 개선을 [공통 가이드](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/TOOL_UI_DESIGN_GUIDE.md)로 정리했습니다. 첫 적용 대상은 (3) Aseprite TagMaster이며 제품별 설계와 구현은 별도 진행합니다.
 - **구현 범위** 로컬 파일을 통한 레이어 전송과 프레임·정렬 지원
 - **운영 버전** [0.3.7 / Rod Latest18](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018) · `ps2ase` · 원본 `0.3.7-rc3-ac0d5d9`. 최초 공개는 Rod17입니다. Toast9에는 기존 0.3.6과 Rod 전환 Bridge가 남아 있습니다.
 - **RC3 런처 검증 (2026-12-01)** [운영 공개 검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md#rod17-운영-배포-2026-12-01) · [격리 Windows 설치·갱신·복구](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md). 기존 링크 보존 및 명시적 재생성 시 추가 링크 제약을 확인했습니다. 직원 PC 적용과 게시 후 호스트 실동작은 미검증입니다.
@@ -578,7 +584,7 @@ README, build_preview.bat, Pixel_Effect_Maker.spec의 폴더형 Preview 절차�
 - **직원 업데이트** 기존 런처에서 업데이트 확인 후 Photoshop ↔ Aseprite 0.3.7을 적용합니다. 직원별 적용 완료는 미확인입니다.
 - **확인일** 2026-12-01
 
-[상세 개발 현황](https://github.com/rodetoast/PS2ASE/blob/codex/photoshop-2027-candidate-20261124/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/PS2ASE) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/PROJECTS.md)
+[상세 개발 현황](https://github.com/rodetoast/PS2ASE/blob/codex/photoshop-2027-candidate-20261124/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/PS2ASE) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/PROJECTS.md)
 
 [상세 상태 최신 링크](https://github.com/rodetoast/PS2ASE/blob/codex/photoshop-2027-candidate-20261124/docs/PROJECT_STATUS.md) · [이 파일의 원본 33bca3f](https://github.com/rodetoast/PS2ASE/blob/33bca3f8cc457180f2fe336ab2be2eb7bd55e70d/docs/PROJECT_STATUS.md)
 
@@ -871,7 +877,7 @@ Qt `LanguageChange` 뒤 두 레이블만 초기화되는 문제를 네 진입점
 [RC4 및 독립 Windows 재검증 인계](https://github.com/rodetoast/toasty/blob/f75f12ec10c7e686954d1559b75dedb0d0027faa/docs/releases/V0.5.0_RC4_HANDOFF.ko.md).
 RC4 독립 Windows 실기동과 네 선택창 한글 표기 재확인 통과, 이슈 #4 종료. [독립 검증](https://github.com/rodetoast/southpaw-development-hub/issues/4#issuecomment-7403819988) · [Rod18 배포 전 검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/UPDATE_DIALOG_0.2.4.ko.md#rod18-통합-후보-확정). 런처 격리 갱신·RC4 실행·사전/설정/로그 보존을 확인했습니다. 원본 RC4를 Rod18에 게시하고 공개 자산·서명을 확인했습니다. [배포 기록](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/UPDATE_DIALOG_0.2.4.ko.md#rod18-정식-배포).
 
-[상세 개발 현황](https://github.com/rodetoast/toasty/blob/9f9aa48c1a336ea21b7963c931a29045918f2fbc/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/PROJECTS.md)
+[상세 개발 현황](https://github.com/rodetoast/toasty/blob/9f9aa48c1a336ea21b7963c931a29045918f2fbc/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/toasty) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/PROJECTS.md)
 
 [상세 상태 최신 링크](https://github.com/rodetoast/toasty/blob/9f9aa48c1a336ea21b7963c931a29045918f2fbc/docs/PROJECT_STATUS.md) · [이 파일의 원본 9f9aa48](https://github.com/rodetoast/toasty/blob/9f9aa48c1a336ea21b7963c931a29045918f2fbc/docs/PROJECT_STATUS.md)
 
@@ -1025,7 +1031,7 @@ README의 main.py 실행, create_build_info.py 및 AsepriteTagMaster.spec 빌드
 - **다음 단계** 후속 배포 시 규칙 데이터 및 Aseprite 연동 범위를 Windows에서 확인합니다.
 - **확인일** 2026-11-24
 
-[상세 개발 현황](https://github.com/rodetoast/TileNamer/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/TileNamer) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/274265f845084f5372669c1c0d3674e95001343a/docs/PROJECTS.md)
+[상세 개발 현황](https://github.com/rodetoast/TileNamer/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/TileNamer) · [프로젝트 목록](https://github.com/rodetoast/southpaw-development-hub/blob/b8d817e96067b8a461565c2be0b2bab5491a345c/docs/PROJECTS.md)
 
 [상세 상태 최신 링크](https://github.com/rodetoast/TileNamer/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) · [이 파일의 원본 26819e0](https://github.com/rodetoast/TileNamer/blob/26819e061aa7c2f312c8c8be75699bbbc3d97469/docs/PROJECT_STATUS.md)
 
