@@ -14,7 +14,9 @@ Southpaw Games 내부 제작 도구의 공통 개발 원칙, 프로젝트 진행
 
 운영 기준 확인 2026-12-08. 각 프로젝트 소스 저장소의 상세 상태 문서를 기준으로 중앙 요약을 갱신합니다.
 
-[관리감독 대화 인계 · 2026-12-08](docs/SUPERVISOR_HANDOFF_2026-12-08.ko.md)
+[관리감독 및 개발 대화 연속성 관리 · 최신 인계 기준](docs/SUPERVISOR_CONTINUITY.md)
+
+[2026-12-08 인계 기록](docs/SUPERVISOR_HANDOFF_2026-12-08.ko.md)
 
 ## 웹 접근이 제한된 ChatGPT용 파일
 
