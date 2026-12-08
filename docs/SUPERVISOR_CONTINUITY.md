@@ -6,7 +6,7 @@
 
 - 최신 공식 상태 인계: [2026-12-08 관리감독 인계서](SUPERVISOR_HANDOFF_2026-12-08.ko.md).
 - 당시 통합 참조 파일 기준: [f5b57ee](https://github.com/rodetoast/southpaw-development-hub/blob/f5b57ee3bb92cbd80708562e00a4eb091c02bc48/SOUTHPAW_AI_CONTEXT.md). 스냅샷 이후의 실제 소스·상태·사용자 결정을 확인한다.
-- 현재 작업: (2) Pivot Fixer UX05 구현 완료, STL V2 검수 조건부. [검수 기록](https://github.com/rodetoast/Pivot-Fixer/blob/76c160e92c5876746567b3b9d8933f72db6dce4f/docs/PROJECT_STATUS.md) · [구현 화면](https://github.com/rodetoast/Pivot-Fixer/blob/2b6b54ded642d4516450c64fc3596d41dcf8a5b6/docs/ui-reviews/ux-finishing-05/README.md). 다음은 승인 범위 내 설정/옵션 정보 위계 및 일반 오류 안내 마감, 저장본 재읽기 완료 증거 보완. 제품명·아이콘·패키징·독립 검증·운영 배포는 별도 승인 범위.
+- 현재 작업: (2) Pivot Fixer의 UX05 검수 보완 완료. [설정·옵션, 일반 오류, 저장본 재읽기 및 파일 이력 화면](https://github.com/rodetoast/Pivot-Fixer/blob/8695ee2693b0e098ab63eaf54581a58be0422085/docs/ui-reviews/ux-finishing-05/README.md#stl-v2-검수-후-최종-보완)을 코드와 관련 Qt 시험으로 확인했습니다. 사용자 평가, 제품명·아이콘, 패키징·독립 검증·운영 배포는 별도입니다.
 - 런처: 0.2.4 / Bootstrap v4 / Rod18, Toast9 호환, 시험11은 12월 8일 인계 기준. [#5](https://github.com/rodetoast/southpaw-development-hub/issues/5)·[#6](https://github.com/rodetoast/southpaw-development-hub/issues/6)은 다음 개발 주기에 함께 처리. 즉시 핫픽스·운영 변경하지 않는다. [런처 상태](../projects/launcher.md).
 - 미확인: 이후 Codex 로컬/원격 변경, 직원별 적용, 기존 GPT 중간 대화에만 있던 결정. (8) 지칭은 기존 대화에서 서로 다른 명칭이 나타나므로 [공식 관리 번호](PROJECTS.md)를 기준으로 사용자 확정 전 임의 배정하지 않는다.
 - 인계 문서는 상태의 영구 원본이 아니다. 최신 관련 상태 문서와 검증·이슈를 우선 확인하며 사용자 승인 범위를 승계한다.
