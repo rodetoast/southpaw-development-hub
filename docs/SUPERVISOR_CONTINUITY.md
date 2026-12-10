@@ -4,12 +4,12 @@
 
 ## 현재 관리자 인계 기준 (이 항목을 다음 인계 때 갱신)
 
-- 최신 공식 상태 인계: [2026-12-08 관리감독 인계서](SUPERVISOR_HANDOFF_2026-12-08.ko.md).
-- 당시 통합 참조 파일 기준: [f5b57ee](https://github.com/rodetoast/southpaw-development-hub/blob/f5b57ee3bb92cbd80708562e00a4eb091c02bc48/SOUTHPAW_AI_CONTEXT.md). 스냅샷 이후의 실제 소스·상태·사용자 결정을 확인한다.
-- 현재 작업: (2) Pivot Fixer UX05 최종 보완 및 STL V2 종합 검수 합격. [검수 기록](https://github.com/rodetoast/Pivot-Fixer/blob/c5f1ec5787e9a15aa424b057a9d27d00a2cb408a/docs/PROJECT_STATUS.md). 다음은 담당 GPT에서 사용자 실사용 평가. 좁은 PNG 합성 취소 화면의 입력 경계 잘림/중복 안내는 실제 재현 여부 확인 후 필요한 범위만 보완. 전체 재설계 불필요. 제품명·아이콘 결정, 패키징·독립 검증·운영 배포는 별도 승인 범위.
-- 런처: 0.2.4 / Bootstrap v4 / Rod18, Toast9 호환, 시험11은 12월 8일 인계 기준. [#5](https://github.com/rodetoast/southpaw-development-hub/issues/5)·[#6](https://github.com/rodetoast/southpaw-development-hub/issues/6)은 다음 개발 주기에 함께 처리. 즉시 핫픽스·운영 변경하지 않는다. [런처 상태](../projects/launcher.md).
-- 미확인: 이후 Codex 로컬/원격 변경, 직원별 적용, 기존 GPT 중간 대화에만 있던 결정. (8) 지칭은 기존 대화에서 서로 다른 명칭이 나타나므로 [공식 관리 번호](PROJECTS.md)를 기준으로 사용자 확정 전 임의 배정하지 않는다.
-- 인계 문서는 상태의 영구 원본이 아니다. 최신 관련 상태 문서와 검증·이슈를 우선 확인하며 사용자 승인 범위를 승계한다.
+- 2026-12-10: STL V2 최대 대화 길이 도달, STL V3 인계 준비. [최신 변경분 인계](SUPERVISOR_HANDOFF_2026-12-10.ko.md)와 [V1→V2 인계](SUPERVISOR_HANDOFF_2026-12-08.ko.md) 참조.
+- (2) Sprite Pivot (이전 Pivot Fixer): 운영 v0.3.3, 개발 v0.4.0 RC2 독립 Windows 검증 대기. [최신 상태](../projects/pivot-fixer.md) · [RC2 인계](https://github.com/rodetoast/Pivot-Fixer/blob/eede2e5b4a0532e3313465070aada90a3a4c9b01/docs/RELEASE_CANDIDATE_v0.4.0_RC2.md). 기존 UX05 검수와 제품명·아이콘 결정 반복 금지. 운영 게시 별도 승인.
+- [공통 파일 전달 지침](ARTIFACT_TRANSFER_GUIDE.md): 합성 PNG 중계·원격 원본 검증 성공 기록. ICO/ZIP/대용량·실무 적용·Codex 실제 수신 미검증. 기존 Drive 폴더/정책을 승계하며 중복 시험·권한 확대 불필요.
+- 다음 관리 작업: 기존 생성 스크립트로 통합 참조 갱신, 프로그램 GPT 공통 안내, 승인 자료 실무 적용. [통합 참조 파일](../SOUTHPAW_AI_CONTEXT.md)은 현재 2026-12-08 스냅샷(b8d817e)으로 12-10 변경은 미반영. 최신 원문 우선.
+- 런처: 0.2.4 / Bootstrap v4 / Rod18, Toast9 호환, 시험11은 12월 8일 인계 기준. [#5](https://github.com/rodetoast/southpaw-development-hub/issues/5)·[#6](https://github.com/rodetoast/southpaw-development-hub/issues/6)은 다음 개발 주기까지 보류. [런처 상태](../projects/launcher.md).
+- V1 원문 감사 부분/대기, V2 원문 미확보. V3 수신 확인과 최종 검수 대기. 실제 최신 소스·승인·이슈를 우선하고 프로그램 명칭은 [공식 관리 번호](PROJECTS.md)를 따른다.
 
 ## 복구한 과거 판단과 출처
 
@@ -90,6 +90,8 @@
 - 최종 종결: 확보 가능 범위에 대한 감사와 수신자 검수를 완료하고 잔여 미확인·충돌 및 사용자 판단 필요 사항을 기록했을 때만 사용한다. 완전한 지식 복원이나 누락 0건을 증명할 수 없으면 그렇게 주장하지 않는다.
 
 STL V1 → V2 (2026-12-08): 운영 인계 자료 확보, 과거 지식 감사는 HTML 일부 구간만 검토, 공식 데이터 내보내기 수신 대기, 수신자 최종 검수 대기. 이번에 한해 기존 HTML 두 파일을 STL V2의 보조 자료로 직접 전달할 수 있다. 원본 공개 업로드 금지. 다음 인계부터는 체크포인트와 GitHub 중심으로 진행한다.
+
+STL V2 → V3 (2026-12-10): V2의 최대 대화 길이 도달을 사용자 화면에서 확인. [변경분 인계서](SUPERVISOR_HANDOFF_2026-12-10.ko.md) 작성, V3 수신/검수 대기. V1·V2 전체 원문 감사와 별개로 운영 인계 자료를 준비했다. 이전 V2 현행 표기는 12-08 당시 기록이다.
 
 ### 표준 수신자 프롬프트 (복사하여 사용)
 
