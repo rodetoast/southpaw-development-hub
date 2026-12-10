@@ -18,3 +18,5 @@
 당시 별도 검증으로 인계한 PS2ASE RC3는 격리 설치·전환·복구를 통과했고 Rod17에 공개됐습니다. 현행 Rod18에도 같은 ZIP을 사용합니다. 위 [PS2ASE 배포 기록](ps2ase.md)을 참고합니다.
 
 [상세 개발 현황](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PROJECT_STATUS.md) · [소스 저장소](https://github.com/rodetoast/creative-group-launcher) · [프로젝트 목록](../docs/PROJECTS.md)
+
+2026-12-10 · 운영 Rod18 / 런처 0.2.4를 기준으로 런처 0.2.5와 (2) Sprite Pivot 0.4.0 RC3의 [Rod19 미서명 후보](https://github.com/rodetoast/creative-group-launcher/blob/3ea82bb158fbd573c1d581f805808e03b0676d59/docs/SPRITE_PIVOT_ROD19.ko.md)를 준비했습니다. 기존 Bootstrap v4를 재사용하며 사용자 운영 승인 대기입니다.
