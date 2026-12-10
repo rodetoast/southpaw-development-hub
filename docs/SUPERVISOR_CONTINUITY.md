@@ -5,10 +5,10 @@
 ## 현재 관리자 인계 기준 (이 항목을 다음 인계 때 갱신)
 
 - 2026-12-10: STL V2 최대 대화 길이 도달. 이번 STL V3 관리감독 지시를 기준으로 운영 인계 수신 완료. 현행 관리감독은 STL V3. [최신 변경분 인계](SUPERVISOR_HANDOFF_2026-12-10.ko.md)와 [V1→V2 인계](SUPERVISOR_HANDOFF_2026-12-08.ko.md) 참조.
-- (2) Sprite Pivot (이전 Pivot Fixer): 운영 v0.3.3, 개발 v0.4.0 RC3 (`0.4.0-rc3-04fb658`) 독립 Windows 검증 통과. [최신 상태](../projects/pivot-fixer.md) · [RC3 검증 보고서](https://github.com/rodetoast/Pivot-Fixer/blob/448760a999d48af9289405e78edded7e0e16eac5/docs/ui-reviews/release-candidate-v0.4.0-rc3-independent/README.md). 기존 RC1·RC2 검증은 재사용한다. Rod19 미서명 통합 후보 준비 완료. [런처 검수](https://github.com/rodetoast/creative-group-launcher/blob/3ea82bb158fbd573c1d581f805808e03b0676d59/docs/SPRITE_PIVOT_ROD19.ko.md)에서 기존 설치의 격리 업데이트 및 설정 보존을 확인했다. 운영 서명·게시 승인 대기.
+- (2) Sprite Pivot (이전 Pivot Fixer): STL V3 검수 및 사용자 승인 완료. v0.4.0 (`0.4.0-rc3-04fb658`) [Rod19 운영 공개](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000019). [런처 검수·공개 검증](https://github.com/rodetoast/creative-group-launcher/blob/e17c72d21dbb8b89a7537a73b1afb0191f35c703/docs/SPRITE_PIVOT_ROD19.ko.md#rod19-정식-배포). 실제 직원 PC 적용은 미확인.
 - [공통 파일 전달 지침](ARTIFACT_TRANSFER_GUIDE.md): 합성 PNG 중계·원격 원본 검증 성공 기록. ICO/ZIP/대용량·실무 적용·Codex 실제 수신 미검증. 기존 Drive 폴더/정책을 승계하며 중복 시험·권한 확대 불필요.
 - 다음 관리 작업: 프로그램 GPT 공통 안내 및 승인 자료 실무 적용. [통합 참조 파일](../SOUTHPAW_AI_CONTEXT.md)의 생성일과 원본 기준 커밋을 확인하고 최신 원문을 우선한다.
-- 런처: 0.2.4 / Bootstrap v4 / Rod18, Toast9 호환, 시험11은 12월 8일 인계 기준. [#5](https://github.com/rodetoast/southpaw-development-hub/issues/5)·[#6](https://github.com/rodetoast/southpaw-development-hub/issues/6)은 다음 개발 주기까지 보류. [런처 상태](../projects/launcher.md).
+- 런처: 0.2.5 / Bootstrap v4 / Rod Latest19, Toast Latest9 호환, 시험 Latest11 유지. [#5](https://github.com/rodetoast/southpaw-development-hub/issues/5)·[#6](https://github.com/rodetoast/southpaw-development-hub/issues/6)은 다음 개발 주기까지 보류. [런처 상태](../projects/launcher.md).
 - 별도 인계 감사: V1은 확보 구간만 부분 감사, V2 전체 원문 미확보. 인계 전담 GPT의 수신 확인서 대조와 최종 종결은 미확인. 실제 최신 소스·승인·이슈를 우선하고 프로그램 명칭은 [공식 관리 번호](PROJECTS.md)를 따른다.
 
 ## 복구한 과거 판단과 출처

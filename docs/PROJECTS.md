@@ -1,6 +1,6 @@
 # 프로젝트 목록
 
-운영 기준 확인일 2026-12-08. [Rod 카탈로그18](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018)과 [Toast 호환 카탈로그9](https://github.com/toast-source/creative-group-releases/releases/tag/production-catalog-000009)의 현재 Latest·보존 자산 해시·서명을 대조했습니다. 각 프로젝트의 검증 범위는 연결된 기록을 참고합니다.
+운영 기준 확인일 2026-12-10. [Rod 카탈로그19](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000019) 공개 자산과 운영 서명, [Toast 호환 카탈로그9](https://github.com/toast-source/creative-group-releases/releases/tag/production-catalog-000009) 및 시험11 보존을 확인했습니다. 세부 범위는 [배포 기록](https://github.com/rodetoast/creative-group-launcher/blob/e17c72d21dbb8b89a7537a73b1afb0191f35c703/docs/SPRITE_PIVOT_ROD19.ko.md#rod19-정식-배포)을 참고합니다.
 
 공통 시각·사용성 참고 [Southpaw Design System](design-system/README.md) · [기존 도구 UI 가이드](TOOL_UI_DESIGN_GUIDE.md).
 
@@ -26,12 +26,12 @@
 
 | 프로그램 | 런처 app_id | 운영 버전 | 개발 상태 | 상세 |
 | --- | --- | --- | --- | --- |
-| [Southpaw 도구 런처](../projects/launcher.md) | `creative-group-launcher` | 0.2.4 | Rod18 / Bootstrap v4. [#5](https://github.com/rodetoast/southpaw-development-hub/issues/5)·[#6](https://github.com/rodetoast/southpaw-development-hub/issues/6)은 다음 개발 주기. | [운영 Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018) |
+| [Southpaw 도구 런처](../projects/launcher.md) | `creative-group-launcher` | 0.2.5 | Rod19 / Bootstrap v4. [#5](https://github.com/rodetoast/southpaw-development-hub/issues/5)·[#6](https://github.com/rodetoast/southpaw-development-hub/issues/6)은 다음 개발 주기. | [운영 Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000019) |
 | [TileNamer](../projects/tilenamer.md) | `tilenamer` | 0.1.6 RC3 | RC3 운영. 배포 기록에서 실행에 필요한 내장 규칙 데이터를 포함합니다. | [상세](https://github.com/rodetoast/TileNamer/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 | [ase_viewer](../projects/ase-viewer.md) | `ase-viewer` | 0.5.8.4 | 0.5.8.5 개발 소스에 Viewport Quick Inspector를 추가했습니다. 운영은 0.5.8.4입니다. | [상세](https://github.com/rodetoast/toastie/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 | [Aseprite Tag Tools](../projects/tag-master.md) | `tag-master` | 0.5.0 | 검증된 RC4 원본을 Rod18에 정식 공개했습니다. 기존 식별자와 사용자 데이터 계약 유지. | [Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018) · [독립 검증](https://github.com/rodetoast/southpaw-development-hub/issues/4#issuecomment-7403819988) |
 | [Photoshop ↔ Aseprite](../projects/ps2ase.md) | `ps2ase` | 0.3.7 | 기존 검증 RC3가 Rod17에 정식 공개됐습니다. 기존 바로가기 보존. | [Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017) · [검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md#rod17-운영-배포-2026-12-01) |
-| [Sprite Pivot](../projects/pivot-fixer.md) | `pivot-fixer` | 0.3.3 | v0.4.0 RC3 (`0.4.0-rc3-04fb658`) 독립 Windows 검증 통과. [Rod19 미서명 후보](https://github.com/rodetoast/creative-group-launcher/blob/3ea82bb158fbd573c1d581f805808e03b0676d59/docs/SPRITE_PIVOT_ROD19.ko.md), 운영 배포 승인 대기. | [독립 검증](https://github.com/rodetoast/Pivot-Fixer/blob/448760a999d48af9289405e78edded7e0e16eac5/docs/ui-reviews/release-candidate-v0.4.0-rc3-independent/README.md) |
+| [Sprite Pivot](../projects/pivot-fixer.md) | `pivot-fixer` | 0.4.0 | 기존 검증 RC3 (`0.4.0-rc3-04fb658`)를 Rod19에 공개했습니다. 기존 설치·실행 계약 유지. | [릴리스 검증](https://github.com/rodetoast/creative-group-launcher/blob/e17c72d21dbb8b89a7537a73b1afb0191f35c703/docs/SPRITE_PIVOT_ROD19.ko.md#rod19-정식-배포) · [프로젝트 상태](https://github.com/rodetoast/Pivot-Fixer/blob/93e2813a2f4027a75f605a161c4262ee1ebde3d6/docs/PROJECT_STATUS.md) |
 | [Pixel Effect Maker](../projects/pixel-effect-maker.md) | 미확정 | 등록 없음 | 소스 0.0.25 Early Preview입니다. 운영 카탈로그 및 독립 Latest Release는 확인되지 않았습니다. | [상세](https://github.com/rodetoast/Pixel_Effect_Maker/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 
 ## 로컬 프로젝트 및 지원 저장소
