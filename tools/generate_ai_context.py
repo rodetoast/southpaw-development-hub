@@ -19,6 +19,8 @@ COMMON_DOCS = (
     "docs/PROJECTS.md",
     "docs/DECISIONS.md",
     "docs/COLLABORATION.md",
+    "docs/ARTIFACT_TRANSFER_GUIDE.md",
+    "docs/SUPERVISOR_CONTINUITY.md",
 )
 STATUS_LINK = re.compile(
     r"\]\((https://github\.com/(rodetoast/[\w.-]+)/blob/"
