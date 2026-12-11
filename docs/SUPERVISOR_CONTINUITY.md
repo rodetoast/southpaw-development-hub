@@ -8,7 +8,7 @@
 - (2) Sprite Pivot (이전 Pivot Fixer): STL V3 검수 및 사용자 승인 완료. v0.4.0 (`0.4.0-rc3-04fb658`) [Rod19 운영 공개](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000019). [런처 검수·공개 검증](https://github.com/rodetoast/creative-group-launcher/blob/e17c72d21dbb8b89a7537a73b1afb0191f35c703/docs/SPRITE_PIVOT_ROD19.ko.md#rod19-정식-배포). 실제 직원 PC 적용은 미확인.
 - [공통 파일 전달 지침](ARTIFACT_TRANSFER_GUIDE.md): 합성 PNG 중계·원격 원본 검증 성공 기록. ICO/ZIP/대용량·실무 적용·Codex 실제 수신 미검증. 기존 Drive 폴더/정책을 승계하며 중복 시험·권한 확대 불필요.
 - 다음 관리 작업: 프로그램 GPT 공통 안내 및 승인 자료 실무 적용. [통합 참조 파일](../SOUTHPAW_AI_CONTEXT.md)의 생성일과 원본 기준 커밋을 확인하고 최신 원문을 우선한다.
-- 런처: 0.2.5 / Bootstrap v4 / Rod Latest19, Toast Latest9 호환, 시험 Latest11 유지. [#5](https://github.com/rodetoast/southpaw-development-hub/issues/5)·[#6](https://github.com/rodetoast/southpaw-development-hub/issues/6)은 다음 개발 주기까지 보류. [런처 상태](../projects/launcher.md).
+- 런처: 운영 0.2.5 / Bootstrap v4 / Rod Latest19, Toast Latest9 호환, 시험 Latest11. [0.2.6 #5·#6 개발 검증](https://github.com/rodetoast/creative-group-launcher/blob/20541321560b725748a2ace898909aaa1f4c36ec/docs/LAUNCHER_0.2.6_SHORTCUTS.ko.md). [#8 카드 아이콘 하위호환 설계](https://github.com/rodetoast/creative-group-launcher/blob/20541321560b725748a2ace898909aaa1f4c36ec/docs/CARD_ICON_CHANNEL.ko.md)는 STL V3 검토 대기다.
 - 별도 인계 감사: V1은 확보 구간만 부분 감사, V2 전체 원문 미확보. 인계 전담 GPT의 수신 확인서 대조와 최종 종결은 미확인. 실제 최신 소스·승인·이슈를 우선하고 프로그램 명칭은 [공식 관리 번호](PROJECTS.md)를 따른다.
 
 ## 복구한 과거 판단과 출처

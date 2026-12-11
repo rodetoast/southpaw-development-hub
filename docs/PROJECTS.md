@@ -26,7 +26,7 @@
 
 | 프로그램 | 런처 app_id | 운영 버전 | 개발 상태 | 상세 |
 | --- | --- | --- | --- | --- |
-| [Southpaw 도구 런처](../projects/launcher.md) | `creative-group-launcher` | 0.2.5 | Rod19 / Bootstrap v4. [#5](https://github.com/rodetoast/southpaw-development-hub/issues/5)·[#6](https://github.com/rodetoast/southpaw-development-hub/issues/6)은 다음 개발 주기. | [운영 Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000019) |
+| [Southpaw 도구 런처](../projects/launcher.md) | `creative-group-launcher` | 0.2.5 | Rod19 / Bootstrap v4. [0.2.6 #5·#6 개발·검증](https://github.com/rodetoast/creative-group-launcher/blob/20541321560b725748a2ace898909aaa1f4c36ec/docs/LAUNCHER_0.2.6_SHORTCUTS.ko.md) 및 [#8 설계 검토 대기](https://github.com/rodetoast/creative-group-launcher/blob/20541321560b725748a2ace898909aaa1f4c36ec/docs/CARD_ICON_CHANNEL.ko.md). | [운영 Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000019) |
 | [TileNamer](../projects/tilenamer.md) | `tilenamer` | 0.1.6 RC3 | 출력 사전 검사와 쓰기 실패 복구를 개발 브랜치에서 검증했습니다. | [상세](https://github.com/rodetoast/TileNamer/blob/c6d97674148d513b6ed66f75b1e23c68c9a83c0a/docs/PROJECT_STATUS.md) |
 | [ase_viewer](../projects/ase-viewer.md) | `ase-viewer` | 0.5.8.4 | 0.5.8.5 개발 소스에 Viewport Quick Inspector를 추가했습니다. 운영은 0.5.8.4입니다. | [상세](https://github.com/rodetoast/toastie/blob/codex/migration-checkpoint-20261117/docs/PROJECT_STATUS.md) |
 | [Aseprite Tag Tools](../projects/tag-master.md) | `tag-master` | 0.5.0 | 검증된 RC4 원본을 Rod18에 정식 공개했습니다. 기존 식별자와 사용자 데이터 계약 유지. | [Release](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000018) · [독립 검증](https://github.com/rodetoast/southpaw-development-hub/issues/4#issuecomment-7403819988) |
